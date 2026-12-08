@@ -1,3118 +1,2090 @@
 <!DOCTYPE html>
-<html lang="id" data-theme="dark">
+<html lang="id">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>MUBES HIPMI PT Telkom University Purwokerto — Kabinet Artha Jayana</title>
-  <meta name="description" content="Portal Resmi Persiapan Musyawarah Besar (MUBES) UKM HIPMI PT Telkom University Purwokerto — Kabinet Artha Jayana. Laporan Pertanggungjawaban (LPJ) per departemen, rundown sidang, bagan panitia, RAB, dan mitigasi risiko.">
-  <meta name="keywords" content="MUBES HIPMI, HIPMI PT Telkom University Purwokerto, Kabinet Artha Jayana, Yossika Putra Erlangga, Musyawarah Besar, Wirausaha Mahasiswa">
-  <meta name="author" content="Yossika Putra Erlangga (Ketua Panitia MUBES)">
+  <meta name="theme-color" content="#F8F7F3">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <title>Musyawarah Besar (MUBES) 2026 — HIPMI PT Telkom University Purwokerto</title>
+  <meta name="description" content="Portal Resmi Musyawarah Besar (MUBES) 2026 UKM HIPMI PT Telkom University Purwokerto — Kabinet Artha Jayana. Informasi persidangan, LPJ departemen, dokumen resmi, transparansi anggaran, dan portal kerja divisi.">
+  <meta name="author" content="Panitia Pelaksana MUBES HIPMI PT Telkom University Purwokerto">
 
-  <!-- OpenGraph for Social / WhatsApp Sharing -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="MUBES HIPMI PT Tel-U Purwokerto — Kabinet Artha Jayana">
-  <meta property="og:description" content="Agenda Musyawarah Besar tahunan HIPMI PT Tel-U Purwokerto: Evaluasi LPJ departemen, apresiasi pengurus, dan suksesi kepemimpinan wirausaha muda.">
+  <meta property="og:title" content="MUBES HIPMI PT Tel-U Purwokerto 2026 — Kabinet Artha Jayana">
+  <meta property="og:description" content="Satu portal untuk menyatukan informasi, koordinasi, akuntabilitas, dan keberlanjutan organisasi.">
   <meta property="og:image" content="https://www.yossikaputra.my.id/assets/img/hipmi-artha-jayana-emblem.webp">
-  <meta property="og:url" content="https://www.yossikaputra.my.id/mubes-hipmi.html">
+  <meta property="og:url" content="https://www.yossikaputra.my.id/mubes-hipmi">
 
   <link rel="icon" type="image/x-icon" href="/favicon.ico">
-  
-  <!-- Resource Hints & Google Fonts Optimization -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700;800&display=swap">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700;800&display=swap" media="print" onload="this.media='all'">
-  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700;800&display=swap"></noscript>
-  <link rel="preload" as="image" href="assets/img/logo-hipmi-pt-telu-official.webp" type="image/webp">
-  <link rel="preload" as="image" href="assets/img/logo-artha-jayana.webp" type="image/webp">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js" defer></script>
 
   <style>
     :root {
-      --bg-base: #090704;
-      --bg-elevated: #140f08;
-      --bg-surface: rgba(24, 18, 11, 0.82);
-      --glass-card: rgba(26, 20, 12, 0.78);
-      --glass-card-hover: rgba(38, 29, 17, 0.92);
-      --border-fine: rgba(212, 175, 55, 0.15);
-      --border-accent: rgba(212, 175, 55, 0.42);
-      --border-accent-strong: #d4af37;
-      --text-main: #fdfbf7;
-      --text-sub: #cbd5e1;
-      --text-dim: #94a3b8;
-      --gold: #d4af37;
-      --gold-bright: #fbbf24;
-      --gold-glow: rgba(212, 175, 55, 0.32);
-      --crimson: #c51a1b;
-      --crimson-glow: rgba(197, 26, 27, 0.28);
-      --emerald: #10b981;
-      --rose: #f43f5e;
-      --sky: #eab308;
-      --font-display: 'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
-      --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-      --radius-sm: 10px;
+      --bg-page: #F8F7F3;
+      --bg-surface: #FFFFFF;
+      --bg-soft: #F2EFE8;
+      --bg-dark: #171717;
+      --text-primary: #171717;
+      --text-secondary: #737373;
+      --text-on-dark: #F8F7F3;
+      --gold: #B99550;
+      --gold-dark: #9A793A;
+      --gold-soft: #F2E8D5;
+      --border: #E8E4DC;
+      --border-strong: #D6CFC2;
+      --radius-sm: 12px;
       --radius-md: 16px;
-      --radius-lg: 24px;
-      --radius-full: 9999px;
-      --transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+      --radius-lg: 18px;
+      --shadow-soft: 0 2px 14px rgba(23, 23, 23, 0.04);
+      --shadow-hover: 0 8px 28px rgba(23, 23, 23, 0.07);
+      --font-serif: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --transition: all 0.22s cubic-bezier(0.16, 1, 0.3, 1);
     }
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
     html {
       scroll-behavior: smooth;
       font-size: 16px;
-      -webkit-text-size-adjust: 100%;
-      text-size-adjust: 100%;
-      overflow-x: hidden;
-      max-width: 100vw;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *:not(.live-marquee-track):not(.hero-bg-layer):not(.live-dot),
+      *::before,
+      *::after {
+        transition: none !important;
+      }
     }
 
     body {
-      background-color: var(--bg-base);
-      color: var(--text-main);
-      font-family: var(--font-body);
+      background-color: var(--bg-page);
+      color: var(--text-primary);
+      font-family: var(--font-sans);
       line-height: 1.65;
-      overflow-x: hidden;
-      max-width: 100vw;
-      width: 100%;
-      position: relative;
-      -webkit-font-smoothing: antialiased;
-      -moz-osx-font-smoothing: grayscale;
-      padding-bottom: env(safe-area-inset-bottom, 0);
+      overflow-x: clip;
+      -webkit-tap-highlight-color: transparent;
+      padding-top: env(safe-area-inset-top, 0px);
     }
 
-    /* Ambient Lighting Mesh — HIPMI Executive Gold & Crimson Aura */
-    .ambient-mesh {
-      position: fixed;
-      inset: 0;
-      pointer-events: none;
-      z-index: 0;
-      background: 
-        radial-gradient(ellipse 70% 55% at 50% -5%, rgba(212, 175, 55, 0.28) 0%, transparent 65%),
-        radial-gradient(circle at 10% 42%, rgba(197, 26, 27, 0.22) 0%, transparent 52%),
-        radial-gradient(circle at 90% 68%, rgba(245, 158, 11, 0.20) 0%, transparent 55%),
-        radial-gradient(circle at 50% 100%, rgba(184, 134, 11, 0.14) 0%, transparent 60%);
+    @media (max-width: 768px) {
+      body { padding-bottom: calc(74px + env(safe-area-inset-bottom, 0px)); }
+      .btn, .tab-btn, .accordion-trigger, .mobile-nav-list a {
+        min-height: 44px;
+        touch-action: manipulation;
+      }
+      .site-header {
+        top: 0;
+        padding-top: env(safe-area-inset-top, 0px);
+      }
+    }
+
+    /* ── ANDROID / iOS APP BOTTOM BAR ── */
+    .mobile-app-bar {
+      display: none;
+    }
+
+    @media (max-width: 768px) {
+      .mobile-app-bar {
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        z-index: 150;
+        background: rgba(255, 255, 255, 0.94);
+        backdrop-filter: blur(18px);
+        -webkit-backdrop-filter: blur(18px);
+        border-top: 1px solid var(--border);
+        padding: 0.45rem 0.35rem calc(0.45rem + env(safe-area-inset-bottom, 0px));
+        box-shadow: 0 -6px 24px rgba(23, 23, 23, 0.06);
+      }
+      .mobile-app-item {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 0.2rem;
+        text-decoration: none;
+        color: var(--text-secondary);
+        font-size: 0.67rem;
+        font-weight: 600;
+        padding: 0.25rem 0.15rem;
+        border-radius: 10px;
+        transition: var(--transition);
+      }
+      .mobile-app-item.active,
+      .mobile-app-item:active {
+        color: var(--text-primary);
+        background: var(--gold-soft);
+      }
+      .mobile-app-item svg {
+        width: 19px;
+        height: 19px;
+      }
     }
 
     .container {
       width: 100%;
-      max-width: 1200px;
-      padding-inline: clamp(1rem, 4vw, 2.5rem);
+      max-width: 1180px;
       margin-inline: auto;
-      position: relative;
-      z-index: 1;
-      box-sizing: border-box;
+      padding-inline: clamp(1.1rem, 4vw, 2.5rem);
     }
 
-    /* Tabular figures for precise numeric alignment */
-    .tabular {
-      font-variant-numeric: tabular-nums;
-      font-feature-settings: "tnum";
-    }
+    .tabular { font-variant-numeric: tabular-nums; }
 
-    /* ════ APPLE LIQUID GLASS HEADER ════ */
-    .apple-nav {
+    /* ── HEADER ── */
+    .site-header {
       position: sticky;
       top: 0;
       z-index: 100;
-      background: rgba(10, 8, 5, 0.88);
-      backdrop-filter: blur(24px) saturate(190%);
-      -webkit-backdrop-filter: blur(24px) saturate(190%);
-      border-bottom: 1px solid var(--border-fine);
-      height: 72px;
-      display: flex;
-      align-items: center;
-      transition: var(--transition);
+      background: rgba(248, 247, 243, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
     }
-    .nav-content {
+
+    .header-inner {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      width: 100%;
-    }
-    .nav-brand-group {
-      display: flex;
-      align-items: center;
-      gap: 0.9rem;
-      text-decoration: none;
-      color: var(--text-main);
-    }
-    .brand-emblems {
-      display: flex;
-      align-items: center;
-      gap: 0.4rem;
-    }
-    .brand-logo-img {
-      height: 38px;
-      width: auto;
-      object-fit: contain;
-      filter: drop-shadow(0 2px 8px rgba(0,0,0,0.4));
-    }
-    .brand-text-col {
-      display: flex;
-      flex-direction: column;
-    }
-    .brand-title {
-      font-family: var(--font-display);
-      font-weight: 800;
-      font-size: 1.05rem;
-      letter-spacing: -0.02em;
-      line-height: 1.15;
-    }
-    .brand-kabinet {
-      font-size: 0.72rem;
-      color: var(--gold);
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.12em;
+      height: 70px;
+      gap: 1rem;
     }
 
-    .nav-links-wrap {
-      display: flex;
-      align-items: center;
-      gap: 1.4rem;
-      list-style: none;
-    }
-    .nav-a {
-      color: var(--text-sub);
-      text-decoration: none;
-      font-size: 0.86rem;
-      font-weight: 600;
-      transition: var(--transition);
-      display: inline-flex;
-      align-items: center;
-      gap: 0.35rem;
-    }
-    .nav-a:hover {
-      color: var(--gold);
-    }
-    .nav-actions {
+    .brand {
       display: flex;
       align-items: center;
       gap: 0.75rem;
-    }
-
-    /* Buttons with Apple Tactile Feedback */
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.5rem;
-      padding: 0.65rem 1.35rem;
-      border-radius: var(--radius-full);
-      font-size: 0.88rem;
-      font-weight: 700;
       text-decoration: none;
-      transition: var(--transition);
-      cursor: pointer;
-      border: 1px solid transparent;
-      white-space: nowrap;
-      font-family: var(--font-body);
-    }
-    .btn:active {
-      transform: scale(0.97);
-    }
-    .btn-gold {
-      background: linear-gradient(135deg, #d4af37, #b8860b);
-      color: #050811;
-      box-shadow: 0 4px 20px var(--gold-glow), inset 0 1px 0 rgba(255,255,255,0.3);
-      border-color: #d4af37;
-    }
-    .btn-gold:hover {
-      background: linear-gradient(135deg, #f59e0b, #d4af37);
-      transform: translateY(-2px);
-      box-shadow: 0 6px 26px rgba(212, 175, 55, 0.45);
-      color: #000;
-    }
-    .btn-glass {
-      background: rgba(255, 255, 255, 0.05);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      border: 1px solid var(--border-fine);
-      color: var(--text-main);
-    }
-    .btn-glass:hover {
-      background: rgba(255, 255, 255, 0.1);
-      border-color: var(--border-accent);
-      color: #fff;
-      transform: translateY(-2px);
-    }
-    .btn-sm {
-      padding: 0.45rem 1rem;
-      font-size: 0.82rem;
+      color: var(--text-primary);
+      flex-shrink: 0;
     }
 
-    /* ════ EXECUTIVE MARQUEE TICKER ════ */
-    .marquee-container {
-      width: 100%;
-      overflow: hidden;
-      background: rgba(18, 14, 8, 0.85);
-      border-top: 1px solid var(--border-fine);
-      border-bottom: 1px solid var(--border-fine);
-      padding: 0.55rem 0;
-      user-select: none;
-      -webkit-mask-image: linear-gradient(to right, transparent 0%, black 8%, black 92%, transparent 100%);
-      mask-image: linear-gradient(to right, transparent 0%, black 8%, black 92%, transparent 100%);
+    .card, .grid-2 > *, .grid-3 > *, .hero-grid > * {
+      min-width: 0;
+      max-width: 100%;
+      overflow-wrap: anywhere;
     }
-    .marquee-track {
+    .btn:active, .tab-btn:active, .mobile-app-item:active { transform: scale(0.96); }
+
+    .live-marquee {
+      background: var(--bg-soft);
+      border-bottom: 1px solid var(--border);
+      overflow: hidden;
+      white-space: nowrap;
+      padding: 0.45rem 0;
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: var(--gold-dark);
+      user-select: none;
+    }
+    .live-marquee-track {
       display: flex;
       width: max-content;
-      animation: marquee-slide 34s linear infinite;
-      gap: 2rem;
+      will-change: transform;
+      animation: publicTicker 28s linear infinite;
     }
-    .marquee-item {
+    .live-marquee-group {
       display: inline-flex;
       align-items: center;
-      gap: 0.6rem;
-      font-family: var(--font-display);
-      font-size: 0.75rem;
-      font-weight: 700;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: var(--text-sub);
+      gap: 2.25rem;
+      padding-right: 2.25rem;
+      flex-shrink: 0;
     }
-    .marquee-dot {
-      width: 5px;
-      height: 5px;
-      border-radius: 50%;
-      background: var(--gold);
-      box-shadow: 0 0 6px var(--gold);
-    }
-    @keyframes marquee-slide {
+    .live-marquee:hover .live-marquee-track { animation-play-state: paused; }
+    @keyframes publicTicker {
       0% { transform: translate3d(0, 0, 0); }
       100% { transform: translate3d(-50%, 0, 0); }
     }
 
-    /* ════ HERO SECTION ════ */
-    .hero {
-      padding: 4.5rem 0 3.5rem;
-      text-align: center;
-      position: relative;
-    }
-
-    /* Dual Emblem Floating Badge */
-    .dual-emblem-badge {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.65rem;
-      max-width: 100%;
-      background: rgba(24, 18, 10, 0.82);
-      border: 1px solid var(--border-accent);
-      padding: 0.45rem 1.15rem 0.45rem 0.65rem;
-      border-radius: var(--radius-full);
-      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.1);
-      margin-bottom: 1.75rem;
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
-      flex-wrap: wrap;
-    }
-    .emblem-pair {
+    .brand-logos {
       display: flex;
       align-items: center;
-      gap: 0.4rem;
+      gap: 0.35rem;
     }
-    .emblem-icon {
-      height: 32px;
-      width: 32px;
+
+    .brand-logos img {
+      width: 30px;
+      height: 30px;
       object-fit: contain;
-      filter: drop-shadow(0 2px 6px rgba(0,0,0,0.5));
-    }
-    .emblem-label {
-      font-family: var(--font-display);
-      font-size: 0.76rem;
-      font-weight: 800;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: #fff;
-    }
-    .emblem-label span {
-      color: var(--gold);
+      border-radius: 6px;
     }
 
-    .hero-title {
-      font-family: var(--font-display);
-      font-size: clamp(1.85rem, 6vw, 4.4rem);
-      font-weight: 800;
-      line-height: 1.12;
-      letter-spacing: -0.03em;
-      color: #fff;
-      margin-bottom: 1.25rem;
-      max-width: 1040px;
-      margin-inline: auto;
-      overflow-wrap: break-word;
-      word-wrap: break-word;
-    }
-    .hero-title span {
-      background: linear-gradient(135deg, #ffffff 40%, var(--gold) 85%, #f59e0b 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-    }
-
-    .hero-desc {
-      font-size: clamp(1rem, 2vw, 1.18rem);
-      color: var(--text-sub);
-      max-width: 820px;
-      margin: 0 auto 2.5rem;
-      line-height: 1.65;
-    }
-
-    /* Live Countdown Widget — Apple Dynamic Island Style */
-    .countdown-widget {
-      background: rgba(20, 15, 9, 0.82);
-      border: 1px solid var(--border-accent);
-      border-radius: var(--radius-lg);
-      padding: 1.5rem 2rem;
-      max-width: 640px;
-      margin: 0 auto 2.5rem;
-      backdrop-filter: blur(20px);
-      -webkit-backdrop-filter: blur(20px);
-      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.12);
-    }
-    .countdown-top-lbl {
+    .brand-text {
       display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.5rem;
-      font-size: 0.78rem;
-      font-weight: 800;
-      letter-spacing: 0.15em;
-      text-transform: uppercase;
-      color: var(--gold);
-      margin-bottom: 1rem;
-    }
-    .countdown-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 0.85rem;
-    }
-    .countdown-slot {
-      background: rgba(255, 255, 255, 0.03);
-      border: 1px solid var(--border-fine);
-      border-radius: var(--radius-sm);
-      padding: 0.85rem 0.5rem;
-    }
-    .slot-num {
-      font-family: var(--font-display);
-      font-size: clamp(1.8rem, 4vw, 2.8rem);
-      font-weight: 800;
-      color: #fff;
-      line-height: 1;
-      margin-bottom: 0.2rem;
-    }
-    .slot-name {
-      font-size: 0.72rem;
-      font-weight: 600;
-      color: var(--text-dim);
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-    }
-
-    /* Interactive Theme Previewer */
-    .theme-preview-card {
-      background: rgba(22, 17, 10, 0.78);
-      border: 1px solid var(--border-fine);
-      border-radius: var(--radius-md);
-      padding: 1.5rem 1.75rem;
-      max-width: 860px;
-      margin: 0 auto 2.5rem;
-      text-align: left;
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
-    }
-    .theme-nav-bar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1rem;
-      flex-wrap: wrap;
-      margin-bottom: 0.9rem;
-    }
-    .theme-nav-title {
-      font-size: 0.8rem;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.12em;
-      color: var(--gold);
-      display: inline-flex;
-      align-items: center;
-      gap: 0.4rem;
-    }
-    .theme-tab-pills {
-      display: flex;
-      gap: 0.4rem;
-      flex-wrap: wrap;
-    }
-    .theme-pill-btn {
-      padding: 0.35rem 0.85rem;
-      border-radius: var(--radius-full);
-      background: rgba(255, 255, 255, 0.04);
-      border: 1px solid var(--border-fine);
-      color: var(--text-sub);
-      font-size: 0.78rem;
-      font-weight: 700;
-      cursor: pointer;
-      transition: var(--transition);
-      font-family: var(--font-body);
-    }
-    .theme-pill-btn:hover {
-      color: #fff;
-      background: rgba(255, 255, 255, 0.1);
-    }
-    .theme-pill-btn.active {
-      background: var(--gold);
-      color: #090704;
-      border-color: var(--gold);
-      box-shadow: 0 2px 12px var(--gold-glow);
-    }
-    .theme-active-title {
-      font-size: 1.08rem;
-      font-weight: 700;
-      color: #fff;
-      line-height: 1.45;
-      margin-bottom: 0.4rem;
-    }
-    .theme-active-desc {
-      font-size: 0.9rem;
-      color: var(--text-sub);
-      line-height: 1.55;
-    }
-
-    /* Hero Key Stats */
-    .hero-stats-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 1.5rem;
-      max-width: 940px;
-      margin: 0 auto;
-      padding-top: 2rem;
-      border-top: 1px solid var(--border-fine);
-    }
-    .stat-box {
-      text-align: center;
-    }
-    .stat-val-text {
-      font-family: var(--font-display);
-      font-size: 2.2rem;
-      font-weight: 800;
-      color: #fff;
-      line-height: 1.1;
-    }
-    .stat-lbl-text {
-      font-size: 0.78rem;
-      font-weight: 600;
-      color: var(--text-sub);
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      margin-top: 0.3rem;
-    }
-
-    /* ════ SECTIONS ════ */
-    .section {
-      padding: 5.5rem 0;
-      position: relative;
-      border-top: 1px solid var(--border-fine);
-    }
-    .section-head {
-      margin-bottom: 3.5rem;
-      text-align: center;
-    }
-    .section-eyebrow {
-      font-family: var(--font-display);
-      font-size: 0.78rem;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.18em;
-      color: var(--gold);
-      margin-bottom: 0.5rem;
-      display: inline-flex;
-      align-items: center;
-      gap: 0.45rem;
-    }
-    .section-h2 {
-      font-family: var(--font-display);
-      font-size: clamp(2rem, 4vw, 3.2rem);
-      font-weight: 800;
-      letter-spacing: -0.03em;
+      flex-direction: column;
       line-height: 1.15;
-      color: #fff;
-      margin-bottom: 0.85rem;
-    }
-    .section-subtext {
-      font-size: 1.05rem;
-      color: var(--text-sub);
-      max-width: 720px;
-      margin-inline: auto;
-      line-height: 1.65;
     }
 
-    /* ════ SIKLUS ORGANISASI CARDS ════ */
-    .cycle-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 1.75rem;
-    }
-    .cycle-card {
-      background: var(--glass-card);
-      border: 1px solid var(--border-fine);
-      border-radius: var(--radius-md);
-      padding: 2.25rem 2rem;
-      transition: var(--transition);
-      backdrop-filter: blur(20px);
-      -webkit-backdrop-filter: blur(20px);
-      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
-      position: relative;
-    }
-    .cycle-card:hover {
-      transform: translateY(-4px);
-      border-color: var(--border-accent);
-      background: var(--glass-card-hover);
-      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.15);
-    }
-    .cycle-svg-wrap {
-      width: 48px;
-      height: 48px;
-      border-radius: 12px;
-      background: rgba(212, 175, 55, 0.12);
-      border: 1px solid rgba(212, 175, 55, 0.3);
-      color: var(--gold);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin-bottom: 1.4rem;
-    }
-    .cycle-title {
-      font-family: var(--font-display);
-      font-size: 1.25rem;
+    .brand-title {
       font-weight: 700;
-      color: #fff;
-      margin-bottom: 0.6rem;
-    }
-    .cycle-body {
       font-size: 0.92rem;
-      color: var(--text-sub);
-      line-height: 1.6;
+      letter-spacing: -0.01em;
     }
 
-    /* ════ 3-PILLAR BENEFIT TABS ════ */
-    .benefit-panel {
-      background: var(--bg-surface);
-      border: 1px solid var(--border-fine);
-      border-radius: var(--radius-lg);
-      padding: 2.5rem;
-      max-width: 980px;
-      margin: 0 auto;
-      backdrop-filter: blur(20px);
-      -webkit-backdrop-filter: blur(20px);
-      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.1);
-    }
-    .pillar-tabs {
-      display: flex;
-      justify-content: center;
-      gap: 0.75rem;
-      margin-bottom: 2rem;
-      flex-wrap: wrap;
-    }
-    .pillar-btn {
-      padding: 0.65rem 1.4rem;
-      border-radius: var(--radius-full);
-      background: rgba(255, 255, 255, 0.04);
-      border: 1px solid var(--border-fine);
-      color: var(--text-sub);
-      font-weight: 700;
-      font-size: 0.88rem;
-      cursor: pointer;
-      transition: var(--transition);
-      font-family: var(--font-body);
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-    }
-    .pillar-btn.active {
-      background: var(--gold);
-      color: #090704;
-      border-color: var(--gold);
-      box-shadow: 0 4px 18px var(--gold-glow);
-    }
-    .pillar-pane {
-      display: none;
-    }
-    .pillar-pane.active {
-      display: block;
-      animation: fadeIn 0.3s ease;
-    }
-    .benefit-list {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 1rem;
-    }
-    .benefit-row {
-      display: flex;
-      align-items: flex-start;
-      gap: 1.1rem;
-      background: rgba(255, 255, 255, 0.025);
-      border: 1px solid var(--border-fine);
-      padding: 1.25rem 1.5rem;
-      border-radius: var(--radius-md);
-      transition: var(--transition);
-    }
-    .benefit-row:hover {
-      border-color: var(--border-accent);
-      background: rgba(255, 255, 255, 0.04);
-    }
-    .check-svg-box {
-      width: 24px;
-      height: 24px;
-      border-radius: 50%;
-      background: rgba(16, 185, 129, 0.15);
-      border: 1px solid rgba(16, 185, 129, 0.35);
-      color: var(--emerald);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-      margin-top: 0.15rem;
-    }
-    .benefit-desc {
-      font-size: 0.95rem;
-      color: var(--text-main);
-      line-height: 1.6;
-    }
-
-    /* ════ LPJ DEPARTEMEN SHOWCASE ════ */
-    .lpj-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr));
-      gap: 1.75rem;
-    }
-    .lpj-card {
-      background: var(--glass-card);
-      border: 1px solid var(--border-fine);
-      border-radius: var(--radius-md);
-      padding: 1.85rem;
-      transition: var(--transition);
-      display: flex;
-      flex-direction: column;
-      backdrop-filter: blur(20px);
-      -webkit-backdrop-filter: blur(20px);
-    }
-    .lpj-card:hover {
-      border-color: var(--border-accent);
-      transform: translateY(-4px);
-      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.4);
-    }
-    .lpj-top-row {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      margin-bottom: 1rem;
-    }
-    .lpj-code-badge {
-      background: rgba(212, 175, 55, 0.15);
-      border: 1px solid rgba(212, 175, 55, 0.4);
-      color: var(--gold);
-      font-family: var(--font-display);
-      font-size: 0.76rem;
-      font-weight: 800;
-      padding: 0.25rem 0.65rem;
-      border-radius: 6px;
-      letter-spacing: 0.08em;
-    }
-    .lpj-card-title {
-      font-family: var(--font-display);
-      font-size: 1.15rem;
-      font-weight: 700;
-      color: #fff;
-      margin-bottom: 0.6rem;
-    }
-    .lpj-focus-text {
-      font-size: 0.88rem;
-      color: var(--text-sub);
-      line-height: 1.6;
-      margin-bottom: 1.25rem;
-      flex-grow: 1;
-    }
-    .lpj-proker-box {
-      background: rgba(0, 0, 0, 0.35);
-      border: 1px solid var(--border-fine);
-      border-radius: var(--radius-sm);
-      padding: 0.85rem 1rem;
-    }
-    .lpj-proker-lbl {
+    .brand-sub {
       font-size: 0.72rem;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-      color: var(--gold);
-      margin-bottom: 0.25rem;
-      display: flex;
-      align-items: center;
-      gap: 0.35rem;
-    }
-    .lpj-proker-val {
-      font-size: 0.84rem;
-      color: #e2e8f0;
-      line-height: 1.5;
+      color: var(--text-secondary);
+      font-weight: 500;
     }
 
-    /* ════ RUNDOWN TIMELINE ════ */
-    .rundown-filters {
+    .nav-desktop {
       display: flex;
-      justify-content: center;
-      gap: 0.5rem;
-      margin-bottom: 2.5rem;
-      flex-wrap: wrap;
+      align-items: center;
+      gap: 1.35rem;
     }
-    .filter-btn {
-      padding: 0.45rem 1.1rem;
-      border-radius: var(--radius-full);
-      background: rgba(255, 255, 255, 0.04);
-      border: 1px solid var(--border-fine);
-      color: var(--text-sub);
-      font-size: 0.82rem;
-      font-weight: 700;
-      cursor: pointer;
+
+    .nav-desktop a {
+      text-decoration: none;
+      color: var(--text-secondary);
+      font-size: 0.87rem;
+      font-weight: 500;
       transition: var(--transition);
-      font-family: var(--font-body);
-    }
-    .filter-btn.active {
-      background: var(--gold);
-      color: #090704;
-      border-color: var(--gold);
+      white-space: nowrap;
     }
 
-    .timeline-stream {
-      max-width: 880px;
-      margin: 0 auto;
-      position: relative;
-      padding-left: 2rem;
-    }
-    .timeline-stream::before {
-      content: '';
-      position: absolute;
-      left: 7px;
-      top: 15px;
-      bottom: 15px;
-      width: 2px;
-      background: linear-gradient(to bottom, var(--gold), var(--sky), var(--gold));
-      opacity: 0.35;
-    }
-    .timeline-node {
-      position: relative;
-      margin-bottom: 1.5rem;
-    }
-    .timeline-dot {
-      position: absolute;
-      left: -2rem;
-      top: 1.35rem;
-      width: 16px;
-      height: 16px;
-      border-radius: 50%;
-      background: var(--bg-base);
-      border: 3px solid var(--gold);
-      box-shadow: 0 0 10px var(--gold);
-    }
-    .timeline-card {
-      background: var(--glass-card);
-      border: 1px solid var(--border-fine);
-      border-radius: var(--radius-md);
-      padding: 1.5rem 1.75rem;
-      transition: var(--transition);
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
-    }
-    .timeline-card:hover {
-      background: var(--glass-card-hover);
-      border-color: var(--border-accent);
-      transform: translateX(4px);
-    }
-    .timeline-header-row {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1rem;
-      flex-wrap: wrap;
-      margin-bottom: 0.5rem;
-    }
-    .timeline-time-pill {
-      font-family: var(--font-display);
-      font-size: 0.86rem;
-      font-weight: 700;
-      color: var(--gold);
-      background: rgba(212, 175, 55, 0.1);
-      padding: 0.25rem 0.65rem;
-      border-radius: 6px;
-      border: 1px solid rgba(212, 175, 55, 0.25);
-      display: inline-flex;
-      align-items: center;
-      gap: 0.35rem;
-    }
-    .timeline-dur-text {
-      font-size: 0.75rem;
-      color: var(--text-dim);
-      font-weight: 600;
-    }
-    .timeline-title-text {
-      font-family: var(--font-display);
-      font-size: 1.15rem;
-      font-weight: 700;
-      color: #fff;
-      margin-bottom: 0.35rem;
-    }
-    .timeline-desc-text {
-      font-size: 0.92rem;
-      color: var(--text-sub);
-      line-height: 1.6;
-      margin-bottom: 0.85rem;
-    }
-    .timeline-pic-tag {
-      display: flex;
-      align-items: center;
-      gap: 0.4rem;
-      font-size: 0.8rem;
-      color: var(--sky);
-      font-weight: 600;
-    }
+    .nav-desktop a:hover { color: var(--text-primary); }
 
-    /* ════ ORG CHART ════ */
-    .org-chart-wrap {
-      max-width: 1040px;
-      margin: 0 auto;
-    }
-    .org-row-level {
-      display: flex;
-      justify-content: center;
-      gap: 1.5rem;
-      margin-bottom: 2rem;
-      flex-wrap: wrap;
-    }
-    .org-box {
-      background: var(--glass-card);
-      border: 1px solid var(--border-fine);
-      border-radius: var(--radius-md);
-      padding: 1.25rem 1.4rem;
-      text-align: center;
-      transition: var(--transition);
-      min-width: 220px;
-      max-width: 100%;
-      flex: 1 1 260px;
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
-    }
-    .org-box:hover {
-      border-color: var(--border-accent);
-      transform: translateY(-4px);
-    }
-    .org-box.prime {
-      background: linear-gradient(135deg, rgba(212, 175, 55, 0.15), rgba(22, 16, 10, 0.88));
-      border-color: var(--border-accent-strong);
-      box-shadow: 0 10px 30px var(--gold-glow), inset 0 1px 0 rgba(255,255,255,0.15);
-      min-width: 260px;
-      max-width: 100%;
-      flex: 1 1 320px;
-    }
-    .org-role-lbl {
-      font-size: 0.74rem;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.12em;
-      color: var(--gold);
-      margin-bottom: 0.35rem;
-      display: inline-flex;
-      align-items: center;
-      gap: 0.3rem;
-    }
-    .org-person-name {
-      font-family: var(--font-display);
-      font-size: 1.1rem;
-      font-weight: 700;
-      color: #fff;
-    }
-    .org-person-sub {
-      font-size: 0.78rem;
-      color: var(--text-dim);
-      margin-top: 0.2rem;
-    }
-
-    /* Divisions */
-    .divisions-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
-      gap: 1.5rem;
-      margin-top: 2rem;
-    }
-    .division-item-card {
-      background: var(--bg-surface);
-      border: 1px solid var(--border-fine);
-      border-radius: var(--radius-md);
-      padding: 1.6rem;
-      transition: var(--transition);
-    }
-    .division-item-card:hover {
-      border-color: var(--border-accent);
-      transform: translateY(-3px);
-    }
-    .division-name-head {
-      font-family: var(--font-display);
-      font-size: 1.05rem;
-      font-weight: 700;
-      color: #fff;
-      margin-bottom: 0.4rem;
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-    }
-    .division-leader-text {
-      font-size: 0.84rem;
-      color: var(--gold);
-      font-weight: 600;
-      margin-bottom: 0.85rem;
-      padding-bottom: 0.65rem;
-      border-bottom: 1px solid var(--border-fine);
-    }
-    .division-tasks-list {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 0.45rem;
-    }
-    .div-task-row {
-      font-size: 0.82rem;
-      color: var(--text-sub);
-      line-height: 1.45;
-      position: relative;
-      padding-left: 1.1rem;
-    }
-    .div-task-row::before {
-      content: '—';
-      position: absolute;
-      left: 0;
-      color: var(--gold);
-      font-weight: 800;
-    }
-
-    /* ════ RAB SECTION ════ */
-    .rab-container-card {
-      background: var(--bg-surface);
-      border: 1px solid var(--border-fine);
-      border-radius: var(--radius-lg);
-      padding: 2.5rem;
-      max-width: 1040px;
-      margin: 0 auto 2.5rem;
-      backdrop-filter: blur(20px);
-      -webkit-backdrop-filter: blur(20px);
-    }
-    .rab-header-banner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1.5rem;
-      flex-wrap: wrap;
-      margin-bottom: 1.75rem;
-      padding-bottom: 1.5rem;
-      border-bottom: 1px solid var(--border-fine);
-    }
-    .rab-banner-sub {
-      font-size: 0.82rem;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.12em;
-      color: var(--text-sub);
-    }
-    .rab-grand-amount {
-      font-family: var(--font-display);
-      font-size: clamp(2rem, 4vw, 3.2rem);
-      font-weight: 800;
-      color: var(--gold);
-      line-height: 1;
-    }
-    .rab-bar-track {
-      height: 14px;
-      border-radius: var(--radius-full);
-      background: rgba(255, 255, 255, 0.05);
-      display: flex;
-      overflow: hidden;
-      margin-bottom: 1.25rem;
-    }
-    .bar-seg {
-      height: 100%;
-      transition: width 0.6s ease;
-    }
-    .seg-konsumsi { background: #d4af37; }
-    .seg-sekretariat { background: #f59e0b; }
-    .seg-publikasi { background: #10b981; }
-    .seg-logistik { background: #a855f7; }
-    .seg-cadangan { background: #f43f5e; }
-
-    .rab-legend-wrap {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
-      gap: 1rem;
-    }
-    .legend-box {
+    .header-actions {
       display: flex;
       align-items: center;
       gap: 0.6rem;
-      font-size: 0.82rem;
-      color: var(--text-main);
-    }
-    .legend-color-dot {
-      width: 10px;
-      height: 10px;
-      border-radius: 3px;
-      flex-shrink: 0;
     }
 
-    /* Table */
-    .table-scroll-wrap {
-      max-width: 1040px;
-      margin: 0 auto;
-      overflow-x: auto;
-      border: 1px solid var(--border-fine);
-      border-radius: var(--radius-md);
-      background: var(--glass-card);
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
-    }
-    table.data-table {
-      width: 100%;
-      border-collapse: collapse;
-      text-align: left;
-      font-size: 0.88rem;
-    }
-    table.data-table th, table.data-table td {
-      padding: 0.85rem 1.2rem;
-      border-bottom: 1px solid var(--border-fine);
-    }
-    table.data-table th {
-      background: rgba(20, 15, 9, 0.92);
-      font-family: var(--font-display);
-      font-weight: 700;
-      color: #fff;
-      font-size: 0.78rem;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-    }
-    table.data-table tr:hover td {
-      background: rgba(255, 255, 255, 0.02);
-    }
-    table.data-table .group-row td {
-      background: rgba(212, 175, 55, 0.08);
-      font-family: var(--font-display);
-      font-weight: 800;
-      color: var(--gold);
-      border-top: 1px solid var(--border-accent);
-    }
-
-    /* ════ MITIGASI RISIKO MATRIX ════ */
-    .mitigasi-matrix {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
-      gap: 1.5rem;
-      max-width: 1100px;
-      margin: 0 auto;
-    }
-    .risk-panel {
-      background: var(--glass-card);
-      border: 1px solid var(--border-fine);
-      border-radius: var(--radius-md);
-      padding: 1.85rem;
-      transition: var(--transition);
-      display: flex;
-      flex-direction: column;
-      backdrop-filter: blur(20px);
-      -webkit-backdrop-filter: blur(20px);
-    }
-    .risk-panel:hover {
-      border-color: var(--border-accent);
-      transform: translateY(-4px);
-      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.4);
-    }
-    .risk-top-meta {
-      display: flex;
+    .btn {
+      display: inline-flex;
       align-items: center;
-      justify-content: space-between;
-      margin-bottom: 0.75rem;
-      gap: 0.5rem;
-    }
-    .risk-code {
-      font-family: var(--font-display);
-      font-size: 0.8rem;
-      font-weight: 800;
-      color: var(--gold);
-    }
-    .severity-pill {
-      font-size: 0.7rem;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      padding: 0.2rem 0.6rem;
-      border-radius: var(--radius-full);
-    }
-    .sev-kritis {
-      background: rgba(244, 63, 94, 0.18);
-      border: 1px solid #f43f5e;
-      color: #fca5a5;
-    }
-    .sev-tinggi {
-      background: rgba(245, 158, 11, 0.18);
-      border: 1px solid #f59e0b;
-      color: #fde68a;
-    }
-    .sev-sedang {
-      background: rgba(245, 158, 11, 0.18);
-      border: 1px solid #f59e0b;
-      color: #fde68a;
-    }
-    .risk-heading {
-      font-family: var(--font-display);
-      font-size: 1.1rem;
-      font-weight: 700;
-      color: #fff;
-      margin-bottom: 0.6rem;
-      line-height: 1.35;
-    }
-    .risk-impact-box {
-      font-size: 0.85rem;
-      color: var(--text-sub);
-      margin-bottom: 1.25rem;
-      background: rgba(0, 0, 0, 0.3);
-      border-radius: 8px;
-      padding: 0.75rem 0.95rem;
-      border-left: 3px solid rgba(244, 63, 94, 0.7);
-    }
-    .risk-mitigations {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
+      justify-content: center;
       gap: 0.45rem;
-      margin-top: auto;
-    }
-    .mitigation-point {
-      font-size: 0.82rem;
-      color: #e2e8f0;
-      line-height: 1.45;
-      position: relative;
-      padding-left: 1.25rem;
-    }
-    .mitigation-point::before {
-      content: '✓';
-      position: absolute;
-      left: 0;
-      color: var(--emerald);
-      font-weight: 800;
-    }
-
-    /* ════ PHOTO GALLERY ════ */
-    .photo-grid-showcase {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 1.25rem;
-      max-width: 1100px;
-      margin: 0 auto;
-    }
-    .gallery-frame {
-      border-radius: var(--radius-md);
-      overflow: hidden;
-      border: 1px solid var(--border-fine);
-      aspect-ratio: 4 / 3;
-      background: var(--bg-surface);
-      position: relative;
-      transition: var(--transition);
-    }
-    .gallery-frame:hover {
-      transform: scale(1.02);
-      border-color: var(--border-accent);
-      box-shadow: 0 12px 30px rgba(0,0,0,0.5);
-    }
-    .gallery-frame img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-    }
-    .gallery-overlay-lbl {
-      position: absolute;
-      bottom: 0;
-      left: 0;
-      right: 0;
-      background: linear-gradient(to top, rgba(0,0,0,0.85), transparent);
-      padding: 1.5rem 0.85rem 0.65rem;
-      font-size: 0.78rem;
+      padding: 0.62rem 1.15rem;
+      border-radius: var(--radius-sm);
+      font-size: 0.87rem;
       font-weight: 600;
-      color: #fff;
-    }
-
-    /* ════ CTA BANNER ════ */
-    .cta-executive-banner {
-      background: linear-gradient(135deg, rgba(212, 175, 55, 0.15) 0%, rgba(20, 15, 9, 0.95) 100%);
-      border: 1px solid var(--border-accent);
-      border-radius: var(--radius-lg);
-      padding: 3.5rem 2.5rem;
-      text-align: center;
-      max-width: 960px;
-      margin: 0 auto;
-      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255,255,255,0.12);
-    }
-    .cta-h2 {
-      font-family: var(--font-display);
-      font-size: clamp(1.8rem, 3.5vw, 2.6rem);
-      font-weight: 800;
-      color: #fff;
-      margin-bottom: 0.85rem;
-    }
-    .cta-p {
-      font-size: 1.05rem;
-      color: var(--text-sub);
-      max-width: 640px;
-      margin: 0 auto 2rem;
-    }
-    .cta-btn-group {
-      display: flex;
-      justify-content: center;
-      gap: 1rem;
-      flex-wrap: wrap;
-    }
-
-    /* Floating Quick Bar Mobile */
-    .floating-ios-bar {
-      display: none;
-      position: fixed;
-      bottom: 1.25rem;
-      left: 1.25rem;
-      right: 1.25rem;
-      z-index: 99;
-      background: rgba(22, 16, 10, 0.9);
-      backdrop-filter: blur(20px) saturate(190%);
-      -webkit-backdrop-filter: blur(20px) saturate(190%);
-      border: 1px solid var(--border-accent);
-      border-radius: var(--radius-full);
-      padding: 0.5rem 0.85rem;
-      box-shadow: 0 15px 40px rgba(0,0,0,0.6);
-      justify-content: space-between;
-      align-items: center;
-    }
-    .float-title {
-      font-family: var(--font-display);
-      font-size: 0.78rem;
-      font-weight: 800;
-      color: #fff;
-      padding-left: 0.4rem;
-    }
-    .float-title span {
-      color: var(--gold);
-    }
-
-    /* Footer */
-    .site-footer {
-      border-top: 1px solid var(--border-fine);
-      padding: 3.5rem 0;
-      text-align: center;
-      color: var(--text-dim);
-      font-size: 0.85rem;
-    }
-    .footer-emblems {
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      gap: 1rem;
-      margin-bottom: 1.25rem;
-    }
-    .footer-logo {
-      height: 36px;
-      width: auto;
-      object-fit: contain;
-    }
-    .footer-lead {
-      font-family: var(--font-display);
-      font-size: 1.1rem;
-      font-weight: 800;
-      color: #fff;
-      margin-bottom: 0.35rem;
-    }
-
-    /* ════ MAKER ATTRIBUTION BADGE: PRODUCT BY YOSSIKA ════ */
-    .product-by-wrap {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.75rem;
-      margin-top: 1.75rem;
-      padding: 0.35rem 0.6rem;
-      flex-wrap: wrap;
-    }
-    .product-by-label {
-      color: #94a3b8;
-      font-size: 0.85rem;
-      font-weight: 500;
-      letter-spacing: -0.01em;
-    }
-    .product-by-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.65rem;
-      padding: 4px 14px 4px 5px;
-      border-radius: 9999px;
-      background: rgba(22, 17, 10, 0.85);
-      border: 1px solid rgba(212, 175, 55, 0.28);
       text-decoration: none;
-      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.1);
-      transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-    }
-    .product-by-pill:hover {
-      background: rgba(35, 27, 15, 0.95);
-      border-color: var(--gold);
-      transform: translateY(-2px);
-      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.6), 0 0 20px rgba(212, 175, 55, 0.3);
-    }
-    .product-by-avatar {
-      width: 26px;
-      height: 26px;
-      border-radius: 50%;
-      object-fit: cover;
-      border: 1.5px solid var(--gold);
-      display: block;
-    }
-    .product-by-name {
-      color: #ffffff;
-      font-weight: 700;
-      font-size: 0.86rem;
-      letter-spacing: -0.01em;
-    }
-    .product-by-stat {
-      color: #cbd5e1;
-      font-size: 0.78rem;
-      font-weight: 600;
-    }
-    .product-by-badge-icon {
-      color: var(--gold);
-      font-size: 0.8rem;
-      display: inline-flex;
-      align-items: center;
-    }
-    .product-by-socials {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.45rem;
-    }
-    .product-by-social-icon {
-      width: 32px;
-      height: 32px;
-      border-radius: 50%;
-      background: rgba(255, 255, 255, 0.05);
-      border: 1px solid var(--border-fine);
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      color: #cbd5e1;
-      text-decoration: none;
-      transition: all 0.2s ease;
-    }
-    .product-by-social-icon:hover {
-      background: rgba(212, 175, 55, 0.15);
-      color: var(--gold);
-      border-color: var(--gold);
-      transform: translateY(-2px);
-    }
-    @media (max-width: 1024px) {
-      .cycle-grid { grid-template-columns: repeat(2, 1fr); }
-      .photo-grid-showcase { grid-template-columns: repeat(2, 1fr); }
-      .hero-stats-grid { grid-template-columns: repeat(2, 1fr); gap: 1.25rem; }
-    }
-
-    @media (max-width: 868px) {
-      .apple-nav { height: 64px; }
-      .nav-links-wrap { display: none !important; }
-      .nav-actions { gap: 0.5rem; }
-      .nav-actions .btn-glass { display: none !important; }
-      .nav-actions .btn-gold { padding: 0.45rem 0.9rem; font-size: 0.78rem; }
-      
-      .brand-title { font-size: 0.95rem; }
-      .brand-kabinet { font-size: 0.65rem; }
-      .brand-logo-img { height: 32px; }
-
-      .floating-ios-bar { display: flex; }
-      .cycle-grid { grid-template-columns: 1fr; }
-      .divisions-grid { grid-template-columns: 1fr; }
-      .mitigasi-matrix { grid-template-columns: 1fr; }
-      .lpj-grid { grid-template-columns: 1fr; gap: 1.5rem; }
-
-      .official-emblem-showcase {
-        flex-direction: column;
-        padding: 1.5rem 1.25rem;
-        gap: 1.5rem;
-        text-align: center;
-      }
-      .emblem-divider-line {
-        width: 100%;
-        height: 1px;
-        background: linear-gradient(to right, transparent, var(--border-accent), transparent);
-      }
-      .emblem-card-item {
-        flex-direction: column;
-        align-items: center;
-        text-align: center;
-      }
-      .emblem-badge-tag {
-        align-self: center;
-      }
-      .emblem-info-wrap {
-        align-items: center;
-      }
-    }
-
-    @media (max-width: 640px) {
-      .hero { padding: 3rem 0 2rem; }
-      .section { padding: 3.8rem 0; }
-      .section-head { margin-bottom: 2.25rem; }
-
-      .dual-emblem-badge {
-        padding: 0.4rem 0.85rem;
-        border-radius: 16px;
-      }
-      .emblem-icon { height: 26px; width: 26px; }
-      .emblem-label { font-size: 0.68rem; line-height: 1.3; text-align: center; }
-
-      .hero-title {
-        font-size: 1.95rem;
-        line-height: 1.15;
-      }
-      .hero-desc {
-        font-size: 0.92rem;
-        margin-bottom: 1.85rem;
-      }
-
-      .countdown-widget {
-        padding: 1.25rem 0.85rem;
-        border-radius: var(--radius-md);
-      }
-      .countdown-grid {
-        grid-template-columns: repeat(4, 1fr);
-        gap: 0.45rem;
-      }
-      .countdown-slot {
-        padding: 0.65rem 0.35rem;
-      }
-      .slot-num {
-        font-size: 1.45rem;
-      }
-      .slot-name {
-        font-size: 0.62rem;
-        letter-spacing: 0.04em;
-      }
-
-      .theme-preview-card {
-        padding: 1.25rem 1rem;
-      }
-      .theme-tab-pills {
-        width: 100%;
-        justify-content: center;
-      }
-      .theme-pill-btn {
-        flex: 1 1 auto;
-        text-align: center;
-        padding: 0.35rem 0.65rem;
-        font-size: 0.72rem;
-      }
-      .theme-active-title {
-        font-size: 0.96rem;
-      }
-      .theme-active-desc {
-        font-size: 0.82rem;
-      }
-
-      .hero-stats-grid {
-        grid-template-columns: repeat(2, 1fr);
-        gap: 1rem;
-        padding-top: 1.5rem;
-      }
-      .stat-val-text { font-size: 1.75rem; }
-      .stat-lbl-text { font-size: 0.7rem; }
-
-      .benefit-panel {
-        padding: 1.35rem 1rem;
-        border-radius: var(--radius-md);
-      }
-      .pillar-tabs {
-        flex-direction: column;
-        gap: 0.4rem;
-      }
-      .pillar-btn {
-        width: 100%;
-        justify-content: center;
-      }
-
-      .dept-card {
-        padding: 1.25rem 1rem;
-      }
-      .dept-staff-chips {
-        grid-template-columns: 1fr;
-      }
-      .lpj-top-row {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 0.6rem;
-      }
-      .dept-ig-btn {
-        width: 100%;
-        justify-content: center;
-      }
-
-      .timeline-stream {
-        padding-left: 1.5rem;
-      }
-      .timeline-stream::before {
-        left: 5px;
-      }
-      .timeline-dot {
-        left: -1.5rem;
-        width: 13px;
-        height: 13px;
-        top: 1.2rem;
-      }
-      .timeline-card {
-        padding: 1.2rem 1rem;
-      }
-      .timeline-header-row {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 0.35rem;
-      }
-
-      .org-row-level {
-        flex-direction: column;
-        gap: 1rem;
-      }
-      .org-box {
-        width: 100%;
-        min-width: 0 !important;
-        padding: 1.15rem 1rem;
-      }
-      .org-box.prime {
-        min-width: 0 !important;
-      }
-
-      .rab-legend-wrap {
-        grid-template-columns: 1fr;
-        gap: 0.6rem;
-      }
-
-      .photo-grid-showcase {
-        grid-template-columns: 1fr;
-      }
-
-      .cta-executive-banner {
-        padding: 2.25rem 1.25rem;
-      }
-      .cta-h2 { font-size: 1.5rem; }
-      .cta-p { font-size: 0.88rem; }
-      .cta-btn-group .btn {
-        width: 100%;
-      }
-
-      .floating-ios-bar {
-        left: 0.85rem;
-        right: 0.85rem;
-        bottom: 0.85rem;
-        padding: 0.45rem 0.65rem;
-      }
-      .float-title {
-        font-size: 0.72rem;
-      }
-    }
-
-    @media (max-width: 380px) {
-      .hero-title { font-size: 1.65rem; }
-      .slot-num { font-size: 1.25rem; }
-      .countdown-top-lbl { font-size: 0.68rem; }
-      .stat-val-text { font-size: 1.45rem; }
-      .iphone-mockup { max-width: 260px; padding: 5px; }
-      .brand-title { font-size: 0.86rem; }
-      .brand-kabinet { display: none; }
-    }
-
-    /* ════ 9 DEPARTEMEN ARTHA JAYANA STYLES ════ */
-    .dept-card {
-      display: flex;
-      flex-direction: column;
-      gap: 0.85rem;
-    }
-    .dept-ig-btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.45rem;
-      padding: 0.35rem 0.75rem;
-      border-radius: var(--radius-full);
-      background: rgba(225, 48, 108, 0.12);
-      border: 1px solid rgba(225, 48, 108, 0.3);
-      color: #f43f5e;
-      font-size: 0.75rem;
-      font-weight: 700;
-      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid transparent;
       transition: var(--transition);
+      font-family: inherit;
+      white-space: nowrap;
     }
-    .dept-ig-btn:hover {
-      background: rgba(225, 48, 108, 0.25);
-      border-color: #f43f5e;
-      color: #fff;
+
+    .btn-primary {
+      background: var(--text-primary);
+      color: var(--bg-surface);
+    }
+
+    .btn-primary:hover {
+      background: #2c2c2c;
       transform: translateY(-1px);
     }
-    .dept-box-label {
-      font-size: 0.72rem;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--gold);
-      margin-bottom: 0.4rem;
-    }
-    .dept-leaders-list {
-      display: flex;
-      flex-direction: column;
-      gap: 0.4rem;
-    }
-    .dept-person-pill {
-      background: rgba(255, 255, 255, 0.04);
-      border: 1px solid var(--border-fine);
-      border-radius: var(--radius-sm);
-      padding: 0.5rem 0.75rem;
-      display: flex;
-      flex-direction: column;
-      gap: 0.15rem;
-    }
-    .dept-person-pill.leader-pill {
-      border-left: 3px solid var(--gold);
-      background: rgba(212, 175, 55, 0.05);
-    }
-    .dept-person-pill .person-name {
-      font-weight: 700;
-      font-size: 0.88rem;
-      color: #fff;
-    }
-    .dept-person-pill .person-role {
-      font-size: 0.75rem;
-      font-weight: 600;
-      color: var(--gold);
-    }
-    .dept-person-pill .person-prodi {
-      font-size: 0.72rem;
-      color: var(--text-sub);
-    }
-    .dept-staff-chips {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
-      gap: 0.4rem;
-    }
-    .staff-chip {
-      background: rgba(255, 255, 255, 0.03);
-      border: 1px solid rgba(255, 255, 255, 0.06);
-      border-radius: 8px;
-      padding: 0.4rem 0.6rem;
-      display: flex;
-      flex-direction: column;
-      font-size: 0.75rem;
-    }
-    .staff-chip strong {
-      color: #e2e8f0;
-      font-weight: 600;
-      font-size: 0.78rem;
-    }
-    .staff-chip span {
-      color: var(--text-dim);
-      font-size: 0.7rem;
+
+    .btn-gold {
+      background: var(--gold);
+      color: #FFFFFF;
     }
 
-  
-    /* ════ OFFICIAL EMBLEM SHOWCASE ════ */
-    .official-emblem-showcase {
-      margin-top: 3rem;
-      background: linear-gradient(135deg, rgba(20, 15, 9, 0.82), rgba(35, 26, 15, 0.6));
-      border: 1px solid var(--border-accent);
-      border-radius: var(--radius-lg);
-      padding: 2.25rem 2.5rem;
-      display: flex;
-      align-items: center;
-      gap: 2.5rem;
-      box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.1);
-      backdrop-filter: blur(20px);
-      -webkit-backdrop-filter: blur(20px);
+    .btn-gold:hover {
+      background: var(--gold-dark);
+      transform: translateY(-1px);
     }
-    .emblem-card-item {
-      flex: 1;
-      display: flex;
-      align-items: center;
-      gap: 1.5rem;
+
+    .btn-outline {
+      background: var(--bg-surface);
+      color: var(--text-primary);
+      border-color: var(--border-strong);
     }
-    .emblem-img-wrap {
-      flex-shrink: 0;
-      width: 90px;
-      height: 90px;
-      display: flex;
+
+    .btn-outline:hover {
+      border-color: var(--text-primary);
+      background: var(--bg-soft);
+    }
+
+    .btn-sm { padding: 0.45rem 0.85rem; font-size: 0.8rem; }
+
+    .hamburger-btn {
+      display: none;
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      width: 40px;
+      height: 40px;
       align-items: center;
       justify-content: center;
-      background: rgba(255, 255, 255, 0.03);
-      border: 1px solid rgba(255, 255, 255, 0.08);
-      border-radius: var(--radius-md);
-      padding: 0.5rem;
-      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
-    }
-    .emblem-large-img {
-      max-width: 100%;
-      max-height: 100%;
-      object-fit: contain;
-      filter: drop-shadow(0 4px 12px rgba(0,0,0,0.5));
-      transition: transform 0.3s ease;
-    }
-    .emblem-card-item:hover .emblem-large-img {
-      transform: scale(1.08) rotate(2deg);
-    }
-    .artha-gold-img {
-      filter: drop-shadow(0 6px 16px rgba(212, 175, 55, 0.45));
-    }
-    .emblem-info-wrap {
-      display: flex;
-      flex-direction: column;
-      gap: 0.35rem;
-    }
-    .emblem-badge-tag {
-      align-self: flex-start;
-      font-size: 0.68rem;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-      padding: 0.2rem 0.65rem;
-      border-radius: var(--radius-full);
-      background: rgba(212, 175, 55, 0.12);
-      color: #e6ca65;
-      border: 1px solid rgba(212, 175, 55, 0.25);
-    }
-    .emblem-badge-tag.gold-badge {
-      background: rgba(212, 175, 55, 0.15);
-      color: var(--gold);
-      border-color: var(--border-accent);
-    }
-    .emblem-card-title {
-      font-family: var(--font-display);
-      font-size: 1.15rem;
-      font-weight: 800;
-      color: #fff;
-      letter-spacing: -0.01em;
-      margin: 0;
-    }
-    .emblem-card-desc {
-      font-size: 0.84rem;
-      color: var(--text-sub);
-      line-height: 1.45;
-      margin: 0;
-    }
-    .emblem-divider-line {
-      width: 1px;
-      height: 90px;
-      background: linear-gradient(to bottom, transparent, var(--border-accent), transparent);
-      flex-shrink: 0;
-    }
-    @media (max-width: 868px) {
-      .official-emblem-showcase {
-        flex-direction: column;
-        padding: 1.5rem;
-        gap: 1.5rem;
-      }
-      .emblem-divider-line {
-        width: 100%;
-        height: 1px;
-        background: linear-gradient(to right, transparent, var(--border-accent), transparent);
-      }
-      .emblem-card-item {
-        flex-direction: column;
-        text-align: center;
-      }
-      .emblem-badge-tag {
-        align-self: center;
-      }
+      cursor: pointer;
+      color: var(--text-primary);
     }
 
-  
-    /* ════ IPHONE 16 PRO DEVICE MOCKUP FOR INSTAGRAM POSTS ════ */
-    .lpj-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr));
-      gap: 1.75rem;
+    .mobile-drawer {
+      display: none;
+      position: fixed;
+      top: 70px;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: var(--bg-page);
+      z-index: 999;
+      padding: 1.5rem;
+      border-top: 1px solid var(--border);
+      overflow-y: auto;
     }
-    .dept-card {
-      background: var(--glass-card);
-      border: 1px solid var(--border-fine);
+
+    .mobile-drawer.open { display: block; }
+
+    .mobile-nav-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+
+    .mobile-nav-list a {
+      padding: 0.85rem 1rem;
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      text-decoration: none;
+      color: var(--text-primary);
+      font-weight: 500;
+      font-size: 0.95rem;
+    }
+
+    @media (max-width: 980px) {
+      .nav-desktop, .header-actions .hide-mobile { display: none; }
+      .hamburger-btn { display: inline-flex; flex-shrink: 0; }
+    }
+
+    @media (max-width: 480px) {
+      .container { padding-inline: 0.9rem; }
+      .header-inner { gap: 0.45rem; }
+      .brand { min-width: 0; gap: 0.45rem; overflow: hidden; }
+      .brand-logos img { width: 24px; height: 24px; }
+      .brand-sub { display: none; }
+      .brand-title { font-size: 0.78rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+      .header-actions { gap: 0.4rem; flex-shrink: 0; }
+      .header-actions .btn-sm { padding: 0.38rem 0.62rem; font-size: 0.74rem; }
+      .hamburger-btn { width: 36px; height: 36px; }
+    }
+
+    /* ── HERO ── */
+    .hero {
+      position: relative;
+      padding: clamp(3.5rem, 7vw, 6rem) 0 clamp(2.5rem, 5vw, 4rem);
+      overflow: hidden;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-bg-layer {
+      position: absolute;
+      inset: -4%;
+      z-index: 0;
+      background-image:
+        linear-gradient(135deg, rgba(248, 247, 243, 0.93) 0%, rgba(248, 247, 243, 0.86) 55%, rgba(242, 232, 213, 0.88) 100%),
+        url('assets/img/foto-kegiatan/06-hipmi/foto-pelantikan-artha-jayana-pendopo.jpg');
+      background-size: cover;
+      background-position: center 55%;
+      pointer-events: none;
+      animation: heroAmbientDrift 22s ease-in-out infinite alternate;
+    }
+
+    /* ── EDITORIAL KABINET SHOWCASE BANNER ── */
+    .showcase-band {
+      padding: clamp(1.75rem, 3.5vw, 2.75rem) 0;
+      background: var(--bg-page);
+      border-bottom: 1px solid var(--border);
+    }
+    .showcase-editorial-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
       border-radius: var(--radius-lg);
-      padding: clamp(1.2rem, 3vw, 1.75rem);
-      transition: var(--transition);
-      display: flex;
-      flex-direction: column;
-      gap: 1.1rem;
-      backdrop-filter: blur(24px);
-      -webkit-backdrop-filter: blur(24px);
-      box-shadow: 0 16px 36px -10px rgba(0, 0, 0, 0.6);
-      max-width: 100%;
-      box-sizing: border-box;
-    }
-    .dept-card:hover {
-      border-color: var(--border-accent);
-      transform: translateY(-6px);
-      box-shadow: 0 24px 48px -10px rgba(0, 0, 0, 0.8), 0 0 20px rgba(212, 175, 55, 0.15);
-    }
-
-    /* iPhone Frame Container */
-    .iphone-mockup {
-      width: 100%;
-      max-width: 290px;
-      margin: 0 auto 0.5rem auto;
-      border-radius: clamp(32px, 8vw, 42px);
-      background: #000000;
-      padding: 7px;
-      box-shadow: 
-        0 24px 45px -10px rgba(0, 0, 0, 0.85),
-        0 0 0 2.5px #3a2e1b,
-        inset 0 0 0 2px #100d08;
-      position: relative;
-      transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s ease;
-      box-sizing: border-box;
-    }
-    .dept-card:hover .iphone-mockup {
-      transform: translateY(-4px) scale(1.02);
-      box-shadow: 
-        0 30px 55px -10px rgba(0, 0, 0, 0.95),
-        0 0 0 2.5px var(--gold),
-        0 0 25px rgba(212, 175, 55, 0.28);
-    }
-    .iphone-screen {
-      border-radius: 34px;
       overflow: hidden;
-      background: #000000;
-      display: flex;
-      flex-direction: column;
+      box-shadow: 0 14px 40px rgba(23, 23, 23, 0.06);
     }
-
-    /* iPhone Status Bar */
-    .iphone-status-bar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 7px 16px 3px 16px;
-      background: #000000;
-      color: #f8fafc;
-      font-size: 11px;
-      font-weight: 700;
-      font-family: var(--font-body);
-    }
-    .dynamic-island {
-      width: 76px;
-      height: 18px;
-      background: #000000;
-      border-radius: 20px;
-      border: 1px solid rgba(255, 255, 255, 0.12);
-      display: flex;
-      align-items: center;
-      justify-content: flex-end;
-      padding-right: 6px;
-    }
-    .camera-dot {
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: #111;
-      border: 1px solid #222;
-    }
-    .status-icons {
-      display: flex;
-      align-items: center;
-      gap: 5px;
-    }
-
-    /* Instagram In-App Header */
-    .ig-header-bar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 6px 12px;
-      background: #000000;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-    }
-    .ig-user-profile {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-    .ig-user-avatar {
-      width: 28px;
-      height: 28px;
-      border-radius: 50%;
-      border: 1.5px solid var(--gold);
-      object-fit: cover;
-      background: #fff;
-    }
-    .ig-user-info {
-      display: flex;
-      flex-direction: column;
-      line-height: 1.15;
-    }
-    .ig-user-handle {
-      font-size: 11px;
-      font-weight: 700;
-      color: #fff;
-      display: flex;
-      align-items: center;
-      gap: 3px;
-    }
-    .ig-user-subtitle {
-      font-size: 9px;
-      color: var(--gold);
-      font-weight: 600;
-    }
-
-    /* Instagram Canvas Poster Image */
-    .ig-poster-viewport {
-      width: 100%;
-      aspect-ratio: 4 / 5;
-      overflow: hidden;
-      background: #0f0b06;
+    .showcase-photo-frame {
       position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      max-height: 500px;
+      overflow: hidden;
+      background: #171717;
     }
-    .ig-poster-viewport img {
+    .showcase-photo-frame img {
       width: 100%;
       height: 100%;
       object-fit: cover;
+      object-position: center 62%;
       display: block;
-      transition: transform 0.5s ease;
+      transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
     }
-    .dept-card:hover .ig-poster-viewport img {
-      transform: scale(1.05);
+    .showcase-editorial-card:hover .showcase-photo-frame img {
+      transform: scale(1.02);
+    }
+    .showcase-caption-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.85rem 1.5rem;
+      padding: 1.15rem 1.45rem;
+      background: var(--bg-surface);
+      border-top: 1px solid var(--border);
+    }
+    .showcase-caption-title {
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: var(--text-primary);
+      letter-spacing: -0.015em;
+    }
+    .showcase-caption-sub {
+      font-size: 0.84rem;
+      color: var(--text-secondary);
+      margin-top: 0.2rem;
+    }
+    @media (max-width: 768px) {
+      .showcase-photo-frame { aspect-ratio: 4 / 3; max-height: none; }
+      .showcase-photo-frame img { object-position: center center; }
+      .showcase-caption-bar { padding: 0.95rem 1rem; gap: 0.6rem; }
+      .showcase-caption-title { font-size: 0.96rem; }
+      .showcase-caption-sub { font-size: 0.79rem; }
     }
 
-    /* Instagram In-App Action Row */
-    .ig-actions-row {
+    @keyframes heroAmbientDrift {
+      0% { transform: scale(1) translate3d(0, 0, 0); }
+      100% { transform: scale(1.04) translate3d(-1.2%, -1%, 0); }
+    }
+
+    /* Ambient hero background gently drifts continuously */
+
+    .hero > .container { position: relative; z-index: 1; }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 3rem;
+      align-items: center;
+    }
+
+    @media (max-width: 900px) {
+      .hero-grid { grid-template-columns: 1fr; gap: 2rem; }
+    }
+
+    .hero-subtitle-inline {
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--gold-dark);
+      margin-bottom: 1.15rem;
+      letter-spacing: -0.01em;
+    }
+
+    .hero-title {
+      font-family: var(--font-sans);
+      font-size: clamp(2.2rem, 4.4vw, 3.55rem);
+      font-weight: 800;
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+      color: var(--text-primary);
+      margin-bottom: 1rem;
+    }
+
+    .hero-theme-box {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--gold);
+      border-radius: var(--radius-sm);
+      padding: 1rem 1.2rem;
+      margin-bottom: 1.25rem;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .theme-badge-row {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding: 8px 12px 6px 12px;
-      background: #000000;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+      margin-bottom: 0.4rem;
     }
-    .ig-actions-left {
+
+    .theme-label {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--gold-dark);
+    }
+
+    .theme-switch-btn {
+      background: none;
+      border: none;
+      font-size: 0.76rem;
+      color: var(--text-secondary);
+      text-decoration: underline;
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    .theme-switch-btn:hover { color: var(--text-primary); }
+
+    .theme-quote {
+      font-family: var(--font-sans);
+      font-size: 1.15rem;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      color: var(--text-primary);
+      line-height: 1.35;
+    }
+
+    .hero-desc {
+      font-size: 1.02rem;
+      color: var(--text-secondary);
+      max-width: 60ch;
+      margin-bottom: 1.75rem;
+    }
+
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    /* Live Countdown Widget (Executive Minimalist) */
+    .live-clock-bar {
       display: flex;
       align-items: center;
-      gap: 12px;
-      color: #fff;
+      justify-content: space-between;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+      font-size: 0.75rem;
+      color: var(--text-secondary);
+      padding-bottom: 0.55rem;
+      margin-bottom: 0.65rem;
+      border-bottom: 1px solid var(--border);
     }
-    .ig-action-icon {
-      cursor: pointer;
-      transition: transform 0.2s ease, color 0.2s ease;
+    .live-dot {
+      display: inline-block;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #16A34A;
+      margin-right: 0.35rem;
+      animation: livePulse 1.8s infinite;
     }
-    .ig-action-icon:hover {
-      transform: scale(1.15);
+    @keyframes livePulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(1.2); }
+    }
+    .countdown-grid-4 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 0.5rem;
+      margin-top: 0.7rem;
+    }
+    .cd-box {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.55rem 0.35rem;
+      text-align: center;
+    }
+    .cd-num {
+      font-size: 1.35rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+      line-height: 1.1;
+    }
+    .cd-lbl {
+      font-size: 0.66rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-secondary);
+      margin-top: 0.15rem;
+    }
+
+    /* Summary Card */
+    .hero-visual-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 2rem;
+      box-shadow: var(--shadow-soft);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .emblem-showcase {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      padding-bottom: 1.25rem;
+      margin-bottom: 1.25rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .emblem-showcase img {
+      width: 52px;
+      height: 52px;
+      object-fit: contain;
+    }
+
+    .schedule-notice {
+      background: var(--bg-page);
+      border: 1px dashed var(--border-strong);
+      border-radius: var(--radius-sm);
+      padding: 0.9rem 1rem;
+      margin-bottom: 1rem;
+    }
+
+    .schedule-notice-title {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--gold-dark);
+      margin-bottom: 0.25rem;
+    }
+
+    .schedule-notice-text {
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .mini-meta-list {
+      display: grid;
+      gap: 0.6rem;
+      font-size: 0.85rem;
+    }
+
+    .mini-meta-item {
+      display: flex;
+      justify-content: space-between;
+      gap: 0.75rem;
+      color: var(--text-secondary);
+    }
+    .mini-meta-item > span { flex-shrink: 0; white-space: nowrap; }
+
+    .mini-meta-item strong { color: var(--text-primary); text-align: right; }
+
+    /* ── FACTS STRIP ── */
+    .facts-strip {
+      background: var(--bg-surface);
+      border-bottom: 1px solid var(--border);
+      padding: 1.35rem 0;
+    }
+
+    .facts-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 1rem;
+    }
+
+    @media (max-width: 900px) {
+      .facts-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    .fact-item {
+      padding: 0.35rem 0.75rem;
+      border-left: 1px solid var(--border);
+    }
+
+    .fact-item:first-child { border-left: none; padding-left: 0; }
+
+    @media (max-width: 900px) {
+      .fact-item { border-left: none; padding-left: 0; }
+    }
+
+    .fact-label {
+      font-size: 0.73rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-secondary);
+      margin-bottom: 0.2rem;
+    }
+
+    .fact-value {
+      font-weight: 600;
+      font-size: 0.92rem;
+      color: var(--text-primary);
+    }
+
+    .badge-confirm {
+      display: inline-block;
+      font-size: 0.68rem;
+      font-weight: 600;
+      background: var(--gold-soft);
+      color: var(--gold-dark);
+      padding: 0.12rem 0.45rem;
+      border-radius: 999px;
+      margin-top: 0.2rem;
+    }
+
+    /* ── SECTIONS ── */
+    .section {
+      padding: clamp(3rem, 6vw, 4.75rem) 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-alt { background: var(--bg-surface); }
+
+    .section-header {
+      max-width: 680px;
+      margin-bottom: 2.25rem;
+    }
+
+    .section-eyebrow {
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--gold-dark);
+      margin-bottom: 0.45rem;
+      display: block;
+    }
+
+    .section-title {
+      font-family: var(--font-sans);
+      font-size: clamp(1.65rem, 2.8vw, 2.25rem);
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      line-height: 1.18;
+      color: var(--text-primary);
+      margin-bottom: 0.65rem;
+    }
+
+    .section-subtitle {
+      font-size: 0.96rem;
+      color: var(--text-secondary);
+    }
+
+    /* ── CARDS & GRIDS ── */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.25rem;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.25rem;
+    }
+
+    @media (max-width: 850px) {
+      .grid-3, .grid-2 { grid-template-columns: 1fr; }
+    }
+
+    .card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 1.5rem;
+      box-shadow: var(--shadow-soft);
+      transition: var(--transition);
+    }
+
+    .section-alt .card { background: var(--bg-page); }
+
+    .card:hover {
+      border-color: var(--border-strong);
+      box-shadow: var(--shadow-hover);
+    }
+
+    .card-num {
+      font-family: var(--font-serif);
+      font-size: 1.65rem;
+      font-weight: 700;
       color: var(--gold);
+      margin-bottom: 0.5rem;
     }
 
-    /* Instagram Caption Snip */
-    .ig-caption-snip {
-      padding: 0 12px 10px 12px;
-      background: #000000;
-      font-size: 10.5px;
-      line-height: 1.35;
-      color: #cbd5e1;
-    }
-    .ig-caption-snip strong {
-      color: #fff;
+    .card-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin-bottom: 0.45rem;
+      color: var(--text-primary);
     }
 
-
-    /* ════ HARDWARE ACCELERATION & GPU COMPOSITING ════ */
-    .apple-nav, .floating-ios-bar, .marquee-track, .iphone-mockup, .dept-card, .timeline-card {
-      will-change: transform;
-      transform: translateZ(0);
-      -webkit-transform: translateZ(0);
-    }
-    img {
-      image-rendering: -webkit-optimize-contrast;
-    }
-    .table-scroll-wrap {
-      -webkit-overflow-scrolling: touch;
-      scrollbar-width: thin;
-      scrollbar-color: var(--border-accent) var(--bg-surface);
-    }
-    .table-scroll-wrap::-webkit-scrollbar {
-      height: 6px;
-    }
-    .table-scroll-wrap::-webkit-scrollbar-thumb {
-      background: var(--border-accent);
-      border-radius: 4px;
+    .card-text {
+      font-size: 0.9rem;
+      color: var(--text-secondary);
     }
 
+    /* ── TABS (TUJUAN & MANFAAT) ── */
+    .tabs-bar {
+      display: flex;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+      margin-bottom: 1.5rem;
+    }
+
+    .tab-btn {
+      padding: 0.55rem 1.05rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--bg-surface);
+      color: var(--text-secondary);
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      font-family: inherit;
+      transition: var(--transition);
+    }
+
+    .tab-btn.active {
+      background: var(--text-primary);
+      color: var(--bg-surface);
+      border-color: var(--text-primary);
+    }
+
+    .tab-panel { display: none; }
+    .tab-panel.active { display: block; }
+
+    /* ── FLOW & RUNDOWN ── */
+    .flow-steps {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 0.75rem;
+      margin-bottom: 2.25rem;
+    }
+
+    @media (max-width: 980px) {
+      .flow-steps { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    .flow-step {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 1rem;
+    }
+
+    .flow-step-idx {
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--gold-dark);
+      margin-bottom: 0.25rem;
+    }
+
+    .flow-step-name {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .table-wrap {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow-x: auto;
+      box-shadow: var(--shadow-soft);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.88rem;
+      text-align: left;
+    }
+
+    th {
+      background: var(--bg-soft);
+      color: var(--text-primary);
+      font-weight: 600;
+      padding: 0.85rem 1rem;
+      border-bottom: 1px solid var(--border);
+      white-space: nowrap;
+    }
+
+    td {
+      padding: 0.85rem 1rem;
+      border-bottom: 1px solid var(--border);
+      color: var(--text-secondary);
+      vertical-align: top;
+    }
+
+    tr:last-child td { border-bottom: none; }
+    td strong { color: var(--text-primary); }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      align-self: flex-start;
+      flex-shrink: 0;
+      width: fit-content;
+      max-width: 100%;
+      padding: 0.22rem 0.6rem;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 600;
+      background: var(--bg-soft);
+      color: var(--text-primary);
+      white-space: nowrap;
+      line-height: 1.3;
+    }
+
+    .mobile-cards-only {
+      display: none;
+      gap: 0.75rem;
+    }
+    @media (max-width: 768px) {
+      .table-wrap.desktop-table-only { display: none !important; }
+      .mobile-cards-only { display: grid !important; }
+      .pill { white-space: normal; text-align: left; }
+    }
+
+    .pill-gold { background: var(--gold-soft); color: var(--gold-dark); }
+    .pill-green { background: #E7F5EC; color: #166534; }
+    .pill-muted { background: #EFEFEF; color: #525252; }
+
+    /* ── DEPARTEMEN LPJ ── */
+    .dept-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 0.9rem;
+    }
+
+    .dept-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+    }
+
+    .dept-code {
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      color: var(--gold-dark);
+      background: var(--gold-soft);
+      padding: 0.2rem 0.55rem;
+      border-radius: 6px;
+    }
+
+    /* ── ACCORDION PANITIA ── */
+    .accordion-item {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      margin-bottom: 0.75rem;
+      overflow: hidden;
+    }
+
+    .accordion-trigger {
+      width: 100%;
+      background: none;
+      border: none;
+      padding: 1rem 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-family: inherit;
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      cursor: pointer;
+      text-align: left;
+    }
+
+    .accordion-body {
+      display: none;
+      padding: 0 1.25rem 1.15rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+    }
+
+    .accordion-item.open .accordion-body { display: block; padding-top: 0.9rem; }
+
+    /* ── MODAL ── */
+    .modal-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(23, 23, 23, 0.52);
+      z-index: 200;
+      align-items: center;
+      justify-content: center;
+      padding: 1.25rem;
+    }
+
+    .modal-backdrop.open { display: flex; }
+
+    .modal-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      max-width: 640px;
+      width: 100%;
+      max-height: 85vh;
+      overflow-y: auto;
+      padding: 1.75rem;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.18);
+    }
+
+    /* ── FOOTER ── */
+    .site-footer {
+      background: var(--bg-dark);
+      color: var(--text-on-dark);
+      padding: 3.5rem 0 2.5rem;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr;
+      gap: 2rem;
+      padding-bottom: 2rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    @media (max-width: 800px) {
+      .footer-grid { grid-template-columns: 1fr; }
+    }
+
+    .footer-title {
+      font-family: var(--font-sans);
+      font-size: 1.25rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.5rem;
+    }
+
+    .footer-links {
+      list-style: none;
+      display: grid;
+      gap: 0.45rem;
+    }
+
+    .footer-links a {
+      color: #A3A3A3;
+      text-decoration: none;
+      font-size: 0.87rem;
+    }
+
+    .footer-links a:hover { color: #FFFFFF; }
+
+    .footer-bottom {
+      padding-top: 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+      font-size: 0.8rem;
+      color: #A3A3A3;
+    }
   </style>
 </head>
 <body>
-
-  <div class="ambient-mesh" aria-hidden="true"></div>
-
-  <!-- ════ APPLE FROSTED GLASS NAVIGATION ════ -->
-  <header class="apple-nav">
-    <div class="container nav-content">
-      <a href="#hero" class="nav-brand-group">
-        <div class="brand-emblems">
-          <img src="assets/img/logo-hipmi-pt-telu-official.webp" alt="HIPMI PT Tel-U" class="brand-logo-img" width="38" height="38" decoding="async">
-          <img src="assets/img/logo-artha-jayana.webp" alt="Kabinet Artha Jayana" class="brand-logo-img" width="38" height="38" decoding="async">
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#beranda" class="brand">
+        <div class="brand-logos">
+          <img src="assets/img/logo-hipmi-pt-telu-official.webp" alt="Logo HIPMI PT Telkom University Purwokerto">
+          <img src="assets/img/logo-artha-jayana.webp" alt="Logo Kabinet Artha Jayana">
         </div>
-        <div class="brand-text-col">
-          <span class="brand-title">MUBES HIPMI PT</span>
-          <span class="brand-kabinet">Kabinet Artha Jayana</span>
+        <div class="brand-text">
+          <span class="brand-title">MUBES HIPMI PT 2026</span>
+          <span class="brand-sub">Telkom University Purwokerto</span>
         </div>
       </a>
 
-      <nav>
-        <ul class="nav-links-wrap">
-          <li><a href="#latar-belakang" class="nav-a">Konstitusi</a></li>
-          <li><a href="#tujuan-manfaat" class="nav-a">Tujuan</a></li>
-          <li><a href="#departemen" class="nav-a">LPJ</a></li>
-          <li><a href="#rundown" class="nav-a">Rundown</a></li>
-          <li><a href="#panitia" class="nav-a">Panitia</a></li>
-          <li><a href="#rab" class="nav-a">RAB</a></li>
-          <li><a href="#mitigasi" class="nav-a">Mitigasi</a></li>
-        </ul>
+      <nav class="nav-desktop" aria-label="Navigasi Utama">
+        <a href="#beranda">Beranda</a>
+        <a href="#tentang">Tentang MUBES</a>
+        <a href="#agenda">Agenda</a>
+        <a href="#persidangan">Persidangan</a>
+        <a href="#dokumen">Dokumen</a>
+        <a href="#transparansi">Transparansi</a>
       </nav>
 
-      <div class="nav-actions">
-        <a href="proposal-mubes-hipmi.html" target="_blank" class="btn btn-gold btn-sm">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
-          <span>Proposal PDF</span>
-        </a>
-        <a href="index.html" class="btn btn-glass btn-sm">
-          <span>Portofolio</span>
-          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
-        </a>
+      <div class="header-actions">
+        <a href="sidang.html" class="btn btn-outline btn-sm hide-mobile"><i data-lucide="tv" style="width:15px;height:15px;"></i><span>Layar Sidang</span></a>
+        <a href="presentation.html" class="btn btn-outline btn-sm hide-mobile"><i data-lucide="presentation" style="width:15px;height:15px;"></i><span>Presentasi</span></a>
+        <a href="portal.html" class="btn btn-primary btn-sm hide-mobile"><i data-lucide="layout-dashboard" style="width:15px;height:15px;"></i><span>Portal Divisi</span></a>
+        <button class="hamburger-btn" id="menuToggle" aria-label="Buka menu navigasi" aria-expanded="false">
+          <i data-lucide="menu" style="width:20px;height:20px;"></i>
+        </button>
       </div>
     </div>
   </header>
 
-  <!-- ════ EXECUTIVE MARQUEE TICKER ════ -->
-  <div class="marquee-container" aria-hidden="true">
-    <div class="marquee-track">
-      <span class="marquee-item"><span class="marquee-dot"></span> Akuntabilitas Teruji</span>
-      <span class="marquee-item"><span class="marquee-dot"></span> Transparansi LPJ</span>
-      <span class="marquee-item"><span class="marquee-dot"></span> Suksesi Kepemimpinan</span>
-      <span class="marquee-item"><span class="marquee-dot"></span> Pejuang Pengusaha</span>
-      <span class="marquee-item"><span class="marquee-dot"></span> Pengusaha Pejuang</span>
-      <span class="marquee-item"><span class="marquee-dot"></span> HIPMI PT Telkom University Purwokerto</span>
-      <span class="marquee-item"><span class="marquee-dot"></span> Kabinet Artha Jayana</span>
-      <span class="marquee-item"><span class="marquee-dot"></span> Musyawarah Besar 2026</span>
-      <!-- Repeated for seamless loop -->
-      <span class="marquee-item"><span class="marquee-dot"></span> Akuntabilitas Teruji</span>
-      <span class="marquee-item"><span class="marquee-dot"></span> Transparansi LPJ</span>
-      <span class="marquee-item"><span class="marquee-dot"></span> Suksesi Kepemimpinan</span>
-      <span class="marquee-item"><span class="marquee-dot"></span> Pejuang Pengusaha</span>
-      <span class="marquee-item"><span class="marquee-dot"></span> Pengusaha Pejuang</span>
-      <span class="marquee-item"><span class="marquee-dot"></span> HIPMI PT Telkom University Purwokerto</span>
-      <span class="marquee-item"><span class="marquee-dot"></span> Kabinet Artha Jayana</span>
-      <span class="marquee-item"><span class="marquee-dot"></span> Musyawarah Besar 2026</span>
+  <div class="live-marquee" aria-label="Informasi Berjalan MUBES 2026">
+    <div class="live-marquee-track">
+      <div class="live-marquee-group">
+        <span>MUSYAWARAH BESAR (MUBES) 2026 &bull; HIPMI PT TELKOM UNIVERSITY PURWOKERTO</span>
+        <span>JADWAL RESMI: SABTU, 19 DESEMBER 2026 (08.00–17.30 WIB)</span>
+        <span>LOKASI: RUANG KELAS CONNECTING &bull; ACARA INTERNAL PANITIA &amp; PENGURUS</span>
+        <span>FOKUS: EVALUASI LPJ 9 DEPARTEMEN, SIDANG KOMISI AD/ART &amp; KETETAPAN MUBES</span>
+      </div>
+      <div class="live-marquee-group" aria-hidden="true">
+        <span>MUSYAWARAH BESAR (MUBES) 2026 &bull; HIPMI PT TELKOM UNIVERSITY PURWOKERTO</span>
+        <span>JADWAL RESMI: SABTU, 19 DESEMBER 2026 (08.00–17.30 WIB)</span>
+        <span>LOKASI: RUANG KELAS CONNECTING &bull; ACARA INTERNAL PANITIA &amp; PENGURUS</span>
+        <span>FOKUS: EVALUASI LPJ 9 DEPARTEMEN, SIDANG KOMISI AD/ART &amp; KETETAPAN MUBES</span>
+      </div>
     </div>
   </div>
 
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <nav class="mobile-nav-list">
+      <a href="#beranda" onclick="closeMobileMenu()">Beranda</a>
+      <a href="#tentang" onclick="closeMobileMenu()">Tentang MUBES</a>
+      <a href="#agenda" onclick="closeMobileMenu()">Agenda & Rundown</a>
+      <a href="#persidangan" onclick="closeMobileMenu()">LPJ & Persidangan</a>
+      <a href="#dokumen" onclick="closeMobileMenu()">Dokumen MUBES</a>
+      <a href="#transparansi" onclick="closeMobileMenu()">Transparansi & Mitigasi</a>
+      <a href="portal.html">Portal Divisi & Spreadsheet Mode</a>
+      <a href="sidang.html">Layar Sidang Proyektor (Hari H)</a>
+      <a href="presentation.html">Mode Presentasi</a>
+    </nav>
+  </div>
+
   <main>
-    <!-- ════ HERO SECTION ════ -->
-    <section class="hero" id="hero">
-      <div class="container">
-        <!-- Dual Emblem Hero Badge -->
-        <div class="dual-emblem-badge gsap-hero-el">
-          <div class="emblem-pair">
-            <img src="assets/img/logo-hipmi-pt-telu-official.webp" alt="HIPMI PT Telkom Purwokerto" class="emblem-icon" width="32" height="32" decoding="async">
-            <img src="assets/img/logo-artha-jayana.webp" alt="Kabinet Artha Jayana" class="emblem-icon" width="32" height="32" decoding="async">
-          </div>
-          <div class="emblem-label">
-            HIPMI PT TELKOM PURWOKERTO &bull; <span>KABINET ARTHA JAYANA</span>
-          </div>
-        </div>
+    <!-- HERO -->
+    <section class="hero" id="beranda">
+      <div class="hero-bg-layer" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="gsap-hero">
+          <h1 class="hero-title">MUSYAWARAH BESAR 2026</h1>
+          <p class="hero-subtitle-inline">HIPMI PT Telkom University Purwokerto &bull; Kabinet Artha Jayana</p>
 
-        <h1 class="hero-title gsap-hero-el">
-          Musyawarah Besar (MUBES)<br>
-          <span>Estafet Wirausaha Muda Berintegritas</span>
-        </h1>
-
-        <p class="hero-desc gsap-hero-el">
-          Forum konstitusional musyawarah tertinggi UKM HIPMI PT Telkom University Purwokerto — evaluasi laporan pertanggungjawaban (LPJ) per departemen, apresiasi pengurus periode berjalan, dan regenerasi kepemimpinan masa depan.
-        </p>
-
-        <!-- Live Countdown Widget -->
-        <div class="countdown-widget gsap-hero-el">
-          <div class="countdown-top-lbl">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-            <span>Menghitung Hari Menuju Hari-H Pelaksanaan</span>
-          </div>
-          <div class="countdown-grid">
-            <div class="countdown-slot">
-              <div class="slot-num tabular" id="cntDays">00</div>
-              <div class="slot-name">Hari</div>
+          <div class="hero-theme-box">
+            <div class="theme-badge-row">
+              <span class="theme-label" id="themeBadgeLabel">Tema Utama</span>
+              <button type="button" class="theme-switch-btn" id="toggleAltThemeBtn">Lihat Tema Alternatif</button>
             </div>
-            <div class="countdown-slot">
-              <div class="slot-num tabular" id="cntHours">00</div>
-              <div class="slot-name">Jam</div>
-            </div>
-            <div class="countdown-slot">
-              <div class="slot-num tabular" id="cntMinutes">00</div>
-              <div class="slot-name">Menit</div>
-            </div>
-            <div class="countdown-slot">
-              <div class="slot-num tabular" id="cntSeconds">00</div>
-              <div class="slot-name">Detik</div>
-            </div>
+            <p class="theme-quote" id="heroThemeText">“Estafet Wirausaha Muda Berintegritas”</p>
           </div>
-        </div>
 
-        <!-- Interactive Theme Previewer -->
-        <div class="theme-preview-card gsap-hero-el">
-          <div class="theme-nav-bar">
-            <div class="theme-nav-title">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-              <span>Alternatif Tema Musyawarah Besar :</span>
-            </div>
-            <div class="theme-tab-pills" id="themeTabGroup">
-              <button class="theme-pill-btn active" onclick="switchTheme(1)">Tema 1 (Utama)</button>
-              <button class="theme-pill-btn" onclick="switchTheme(2)">Tema 2</button>
-              <button class="theme-pill-btn" onclick="switchTheme(3)">Tema 3</button>
-            </div>
-          </div>
-          <div class="theme-active-title" id="activeThemeTitle">
-            "Navigating Synergy: Melahirkan Pemimpin Pengusaha Muda yang Adaptif, Akuntabel, dan Berkelanjutan"
-          </div>
-          <div class="theme-active-desc" id="activeThemeDesc">
-            Menekankan pentingnya kolaborasi antar departemen, pertanggungjawaban program kerja yang transparan, dan kesiapan suksesi kepengurusan baru di era wirausaha digital.
-          </div>
-        </div>
-
-        <!-- Hero Actions -->
-        <div style="display:flex; justify-content:center; gap:1rem; flex-wrap:wrap; margin-bottom:2.8rem;" class="gsap-hero-el">
-          <a href="#rundown" class="btn btn-gold">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-            <span>Rundown Sidang Pleno</span>
-          </a>
-          <a href="#panitia" class="btn btn-glass">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>
-            <span>Struktur Kepanitiaan</span>
-          </a>
-          <a href="proposal-mubes-hipmi.html" target="_blank" class="btn btn-glass">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
-            <span>Proposal Siap Cetak (A4)</span>
-          </a>
-        </div>
-
-        <!-- Hero Quick Stats Row -->
-        <div class="hero-stats-grid gsap-hero-el">
-          <div class="stat-box">
-            <div class="stat-val-text tabular" data-counter="51">51</div>
-            <div class="stat-lbl-text">Target Peserta</div>
-          </div>
-          <div class="stat-box">
-            <div class="stat-val-text tabular" data-counter="5">5</div>
-            <div class="stat-lbl-text">Sesi Pleno Sidang</div>
-          </div>
-          <div class="stat-box">
-            <div class="stat-val-text tabular" data-counter="9">9</div>
-            <div class="stat-lbl-text">Departemen Artha Jayana</div>
-          </div>
-          <div class="stat-box">
-            <div class="stat-val-text tabular" style="color:var(--gold);">Aula</div>
-            <div class="stat-lbl-text">Venue Kampus Tel-U</div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ════ SECTION 1: LATAR BELAKANG & SIKLUS ORGANISASI ════ -->
-    <section class="section" id="latar-belakang">
-      <div class="container">
-        <div class="section-head gsap-reveal">
-          <span class="section-eyebrow">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
-            <span>Konstitusi & Urgensi</span>
-          </span>
-          <h2 class="section-h2">Fondasi Musyawarah Besar</h2>
-          <p class="section-subtext">
-            MUBES adalah pilar tertinggi suksesi HIPMI PT Telkom University Purwokerto — menegakkan akuntabilitas program kerja dan menjaga siklus kepemimpinan yang sehat.
+          <p class="hero-desc">
+            Forum konstitusional tertinggi UKM HIPMI PT Telkom University Purwokerto untuk evaluasi Laporan Pertanggungjawaban (LPJ) Kabinet Artha Jayana, penyampaian aspirasi, pembahasan AD/ART melalui sidang komisi, serta penetapan keputusan strategis bagi keberlanjutan organisasi.
           </p>
-        </div>
 
-        <div class="cycle-grid">
-          <div class="cycle-card gsap-card">
-            <div class="cycle-svg-wrap">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
-            </div>
-            <h3 class="cycle-title">1. Evaluasi LPJ Objektif</h3>
-            <p class="cycle-body">
-              Bukan sekadar evaluasi umum biasa. Setiap departemen mempertanggungjawabkan realisasi program kerja, efisiensi kas, dan kendala lapangan secara terukur dan transparan.
-            </p>
-          </div>
-
-          <div class="cycle-card gsap-card">
-            <div class="cycle-svg-wrap">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
-            </div>
-            <h3 class="cycle-title">2. Apresiasi Pengurus</h3>
-            <p class="cycle-body">
-              Pemberian penghargaan resmi kepada jajaran pengurus, koordinator divisi, dan staf periode berjalan atas dedikasi dan waktu yang dicurahkan demi kemajuan HIPMI PT.
-            </p>
-          </div>
-
-          <div class="cycle-card gsap-card">
-            <div class="cycle-svg-wrap">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg>
-            </div>
-            <h3 class="cycle-title">3. Regenerasi Formatur</h3>
-            <p class="cycle-body">
-              Penyempurnaan tata tertib persidangan dan AD/ART, diikuti suksesi Ketua Umum baru yang demokratis, berintegritas, dan menjunjung semboyan <em>Pejuang Pengusaha</em>.
-            </p>
+          <div class="hero-cta-row">
+            <a href="#tentang" class="btn btn-primary">Jelajahi MUBES</a>
+            <a href="#agenda" class="btn btn-outline">Lihat Agenda</a>
+            <a href="portal.html" class="btn btn-gold">Masuk Portal Divisi</a>
           </div>
         </div>
 
-        <!-- ════ OFFICIAL EMBLEM SHOWCASE (DUAL LOGO PROPER) ════ -->
-        <div class="official-emblem-showcase gsap-reveal">
-          <div class="emblem-card-item">
-            <div class="emblem-img-wrap">
-              <img src="assets/img/logo-hipmi-pt-telu-official.webp" alt="Segel Resmi HIPMI PT Telkom Purwokerto" class="emblem-large-img" width="80" height="80" loading="lazy" decoding="async">
-            </div>
-            <div class="emblem-info-wrap">
-              <span class="emblem-badge-tag">Badan Otonom Kemahasiswaan</span>
-              <h4 class="emblem-card-title">HIPMI PT Telkom University Purwokerto</h4>
-              <p class="emblem-card-desc">
-                Organisasi wadah resmi pengusaha muda mahasiswa di bawah naungan Direktorat Akademik & Riset dan Kemahasiswaan Universitas Telkom Kampus Purwokerto.
-              </p>
-            </div>
-          </div>
-
-          <div class="emblem-divider-line" aria-hidden="true"></div>
-
-          <div class="emblem-card-item">
-            <div class="emblem-img-wrap">
-              <img src="assets/img/logo-artha-jayana.webp" alt="Lambang Emas 3D Kabinet Artha Jayana" class="emblem-large-img artha-gold-img" width="80" height="80" loading="lazy" decoding="async">
-            </div>
-            <div class="emblem-info-wrap">
-              <span class="emblem-badge-tag gold-badge">Identitas Kepengurusan 2025/2026</span>
-              <h4 class="emblem-card-title">Kabinet Artha Jayana</h4>
-              <p class="emblem-card-desc">
-                Simbol kejayaan, kemakmuran, dan sinergi adaptif yang merepresentasikan kepengurusan periode 2025/2026 yang bersiap mempertanggungjawabkan amanah.
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ════ SECTION 2: TUJUAN & MANFAAT (3-PILLAR) ════ -->
-    <section class="section" id="tujuan-manfaat" style="background: rgba(18, 14, 8, 0.55);">
-      <div class="container">
-        <div class="section-head gsap-reveal">
-          <span class="section-eyebrow">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-            <span>Dampak & Esensi</span>
-          </span>
-          <h2 class="section-h2">Tujuan & Manfaat Multi-Pihak</h2>
-          <p class="section-subtext">
-            Pelaksanaan MUBES memberikan kontribusi konkret dan terukur bagi organisasi, anggota, serta kampus Telkom University Purwokerto.
-          </p>
-        </div>
-
-        <div class="benefit-panel gsap-reveal">
-          <div class="pillar-tabs">
-            <button class="pillar-btn active" onclick="switchPillar('organisasi')">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/></svg>
-              <span>Bagi UKM HIPMI PT</span>
-            </button>
-            <button class="pillar-btn" onclick="switchPillar('anggota')">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>
-              <span>Bagi Anggota & Kader</span>
-            </button>
-            <button class="pillar-btn" onclick="switchPillar('kampus')">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
-              <span>Bagi Telkom University</span>
-            </button>
-          </div>
-
-          <div class="pillar-pane active" id="pane-organisasi">
-            <ul class="benefit-list">
-              <li class="benefit-row">
-                <div class="check-svg-box">
-                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-                </div>
-                <div class="benefit-desc"><strong>Menjamin Kesinambungan Kepemimpinan:</strong> Estafet tongkat kepengurusan berjalan teratur tanpa kekosongan kekuasaan (vacuum of power).</div>
-              </li>
-              <li class="benefit-row">
-                <div class="check-svg-box">
-                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-                </div>
-                <div class="benefit-desc"><strong>Transparansi & Akuntabilitas Tata Kelola:</strong> Seluruh laporan pertanggungjawaban (LPJ) keuangan dan kegiatan terdokumentasi rapi untuk arsip organisasi.</div>
-              </li>
-              <li class="benefit-row">
-                <div class="check-svg-box">
-                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-                </div>
-                <div class="benefit-desc"><strong>Panduan Strategis Pengurus Baru:</strong> Rekomendasi sidang komisi menjadi kompas haluan kerja bagi kepengurusan periode berikutnya.</div>
-              </li>
-            </ul>
-          </div>
-
-          <div class="pillar-pane" id="pane-anggota">
-            <ul class="benefit-list">
-              <li class="benefit-row">
-                <div class="check-svg-box">
-                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-                </div>
-                <div class="benefit-desc"><strong>Kawah Candra Dimuka Kepemimpinan:</strong> Kader mahasiswa belajar langsung etika persidangan formal, berargumen logis, dan tata kelola musyawarah mufakat.</div>
-              </li>
-              <li class="benefit-row">
-                <div class="check-svg-box">
-                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-                </div>
-                <div class="benefit-desc"><strong>Ruang Aspirasi Demokratis:</strong> Setiap anggota memiliki hak suara dan ruang untuk menyampaikan kritik serta masukan konstruktif demi kemajuan bersama.</div>
-              </li>
-              <li class="benefit-row">
-                <div class="check-svg-box">
-                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-                </div>
-                <div class="benefit-desc"><strong>Networking Pengusaha Muda:</strong> Mempererat silaturahmi antar-angkatan, anggota aktif, dan para alumni demisioner HIPMI PT Tel-U Purwokerto.</div>
-              </li>
-            </ul>
-          </div>
-
-          <div class="pillar-pane" id="pane-kampus">
-            <ul class="benefit-list">
-              <li class="benefit-row">
-                <div class="check-svg-box">
-                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-                </div>
-                <div class="benefit-desc"><strong>Penguatan Indikator Kinerja Kemahasiswaan:</strong> Memperkuat citra Telkom University Purwokerto dalam mencetak mahasiswa aktif, tertib organisasi, dan berjiwa wirausaha.</div>
-              </li>
-              <li class="benefit-row">
-                <div class="check-svg-box">
-                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-                </div>
-                <div class="benefit-desc"><strong>Kaderisasi Berkelanjutan:</strong> Menjaga eksistensi UKM HIPMI PT sebagai inkubator bisnis mahasiswa yang aktif berkontribusi pada akreditasi kampus.</div>
-              </li>
-              <li class="benefit-row">
-                <div class="check-svg-box">
-                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-                </div>
-                <div class="benefit-desc"><strong>Iklim Organisasi Sehat:</strong> Menjadi teladan ormawa yang menjunjung tinggi ketertiban administrasi, kepatuhan perizinan sarana, dan pelaporan SPJ yang bersih.</div>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ════ SECTION 3: LPJ DEPARTEMEN ════ -->
-    <section class="section" id="departemen">
-      <div class="container">
-        <div class="section-head gsap-reveal">
-          <span class="section-eyebrow">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
-            <span>Akuntabilitas Proker</span>
-          </span>
-          <h2 class="section-h2">Laporan Pertanggungjawaban Departemen</h2>
-          <p class="section-subtext">
-            Format LPJ terfokus per departemen, menguji realisasi program kerja, efisiensi anggaran, dan evaluasi tantangan riil di lapangan.
-          </p>
-        </div>
-
-        <div class="lpj-grid" id="lpjContainer">
-          <!-- Populated by JS -->
-        </div>
-      </div>
-    </section>
-
-    <!-- ════ SECTION 4: RUNDOWN SIDANG ════ -->
-    <section class="section" id="rundown" style="background: rgba(18, 14, 8, 0.55);">
-      <div class="container">
-        <div class="section-head gsap-reveal">
-          <span class="section-eyebrow">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-            <span>Susunan Acara Sidang</span>
-          </span>
-          <h2 class="section-h2">Rundown Sidang Interaktif</h2>
-          <p class="section-subtext">
-            Alur persidangan dari registrasi delegasi, sidang pleno pembukaan, LPJ per departemen, hingga penetapan formatur dan penutupan di Aula Tel-U Purwokerto.
-          </p>
-        </div>
-
-        <div class="rundown-filters gsap-reveal" id="rundownFilters">
-          <button class="filter-btn active" onclick="filterRundown('all')">Semua Sesi</button>
-          <button class="filter-btn" onclick="filterRundown('pagi')">Pagi (Pembukaan & LPJ)</button>
-          <button class="filter-btn" onclick="filterRundown('siang')">Siang (ISHOMA & Komisi)</button>
-          <button class="filter-btn" onclick="filterRundown('sore')">Sore (Pemilihan & Penutupan)</button>
-        </div>
-
-        <div class="timeline-stream" id="timelineStream">
-          <!-- Populated by JS -->
-        </div>
-      </div>
-    </section>
-
-    <!-- ════ SECTION 5: STRUKTUR PANITIA ════ -->
-    <section class="section" id="panitia">
-      <div class="container">
-        <div class="section-head gsap-reveal">
-          <span class="section-eyebrow">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-            <span>Kepanitiaan MUBES</span>
-          </span>
-          <h2 class="section-h2">Struktur Organisasi Panitia</h2>
-          <p class="section-subtext">
-            Tim panitia pelaksana yang dipimpin oleh Yossika Putra Erlangga beserta jajaran koordinator divisi yang bertanggung jawab penuh atas kesiapan Aula dan sidang.
-          </p>
-        </div>
-
-        <div class="org-chart-wrap">
-          <!-- Level 1: Pengarah & Pimpinan Kampus -->
-          <div class="org-row-level gsap-reveal">
-            <div class="org-box">
-              <div class="org-role-lbl">Pelindung</div>
-              <div class="org-person-name">Dr. Tenia Wahyuningrum, S.Kom., M.T.</div>
-              <div class="org-person-sub">Direktur Telkom University Purwokerto &bull; NIP. 07820045-1</div>
-            </div>
-            <div class="org-box">
-              <div class="org-role-lbl">Pengarah</div>
-              <div class="org-person-name">Dr. Catur Nugroho, S.Sos., M.I.Kom.</div>
-              <div class="org-person-sub">Wakil Direktur Bidang Akademik & Riset &bull; NIP. 14780035-1</div>
-            </div>
-            <div class="org-box">
-              <div class="org-role-lbl">Penanggung Jawab</div>
-              <div class="org-person-name">Kadarisman, S.Si.</div>
-              <div class="org-person-sub">Ka.Ur Kemahasiswaan, Karier, dan Alumni &bull; NIP. 22960016</div>
-            </div>
-            <div class="org-box">
-              <div class="org-role-lbl">Pembina UKM</div>
-              <div class="org-person-name">Kurnia Indah Sumunar, S.E., M.S.Ak</div>
-              <div class="org-person-sub">Pembina HIPMI PT TUP &bull; NIP. 25910001</div>
-            </div>
-          </div>
-
-          <!-- Level 2: Steering Committee & Ketua Pelaksana -->
-          <div class="org-row-level gsap-reveal">
-            <div class="org-box">
-              <div class="org-role-lbl">Steering Committee (SC)</div>
-              <div class="org-person-name" style="font-size:1.15rem;">Raden Aurel Aditya Kusumawaningyun</div>
-              <div class="org-person-sub">Ketua Umum HIPMI PT TUP &bull; S1 Teknik Informatika (2024)</div>
-            </div>
-            <div class="org-box prime">
-              <div class="org-role-lbl">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                <span>Ketua Pelaksana MUBES</span>
-              </div>
-              <div class="org-person-name" style="font-size:1.35rem;">Yossika Putra Erlangga</div>
-              <div class="org-person-sub" style="color:var(--text-sub);">S1 Teknik Informatika (2024) &bull; NIM. 103112430026</div>
-              <p style="font-size:0.82rem; color:var(--text-sub); margin-top:0.6rem; line-height:1.45;">
-                Memimpin koordinasi perizinan Aula, pengelolaan anggaran, dan eksekusi teknis persidangan MUBES.
-              </p>
-            </div>
-          </div>
-
-          <!-- Level 3: BPH Inti MUBES -->
-          <div class="org-row-level gsap-reveal">
-            <div class="org-box">
-              <div class="org-role-lbl">Ketua Pelaksana</div>
-              <div class="org-person-name">Yossika Putra Erlangga</div>
-              <div class="org-person-sub">S1 Teknik Informatika (2024) &bull; NIM. 103112430026</div>
-            </div>
-            <div class="org-box">
-              <div class="org-role-lbl">Sekretaris Panitia</div>
-              <div class="org-person-name">Salumita Ardiana (Salum)</div>
-              <div class="org-person-sub">S1 Rekayasa Perangkat Lunak (2025) &bull; NIM. 109092530004</div>
-            </div>
-            <div class="org-box">
-              <div class="org-role-lbl">Bendahara Panitia</div>
-              <div class="org-person-name">Nuriyatul Wafiroh (Afi)</div>
-              <div class="org-person-sub">S1 Teknik Logistik (2024) &bull; NIM. 104062400057</div>
-            </div>
-          </div>
-
-          <!-- Divisions Grid -->
-          <div class="divisions-grid" id="divisionsContainer">
-            <!-- Populated by JS -->
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ════ SECTION 6: RAB ════ -->
-    <section class="section" id="rab" style="background: rgba(18, 14, 8, 0.55);">
-      <div class="container">
-        <div class="section-head gsap-reveal">
-          <span class="section-eyebrow">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
-            <span>Transparansi Finansial</span>
-          </span>
-          <h2 class="section-h2">Rancangan Anggaran Biaya (RAB)</h2>
-          <p class="section-subtext">
-            Alokasi anggaran efisien skala 51 peserta & panitia di Aula Telkom University Purwokerto dengan menu makan siang lengkap.
-          </p>
-        </div>
-
-        <div class="rab-container-card gsap-reveal">
-          <div class="rab-header-banner">
+        <aside class="hero-visual-card gsap-hero" aria-label="Ringkasan Informasi Acara">
+          <div class="emblem-showcase">
+            <img src="assets/img/logo-hipmi-pt-telu-official.webp" alt="HIPMI PT Tel-U Purwokerto">
+            <img src="assets/img/logo-artha-jayana.webp" alt="Kabinet Artha Jayana">
             <div>
-              <div class="rab-banner-sub">Total Anggaran Biaya Pelaksanaan MUBES :</div>
-              <div style="font-size:0.85rem; color:var(--text-sub);">Didanai Penuh Dana Kemahasiswaan Tel-U (Acc Rp 800.000,-) &bull; 51 Kotak Makan Siang</div>
+              <div style="font-weight:700; font-size:0.95rem;">Kabinet Artha Jayana</div>
+              <div style="font-size:0.8rem; color:var(--text-secondary);">Satu portal, satu data, tata kelola terarah</div>
             </div>
-            <div class="rab-grand-amount tabular">Rp 800.000,-</div>
           </div>
 
-          <!-- Progress bar -->
-          <div class="rab-bar-track">
-            <div class="bar-seg seg-konsumsi" style="width: 68.75%;" title="Konsumsi Makan Siang 51 Org (68.75%)"></div>
-            <div class="bar-seg seg-sekretariat" style="width: 13.75%;" title="Kesekretariatan & LPJ (13.75%)"></div>
-            <div class="bar-seg seg-logistik" style="width: 11.25%;" title="Banner Backdrop (11.25%)"></div>
-            <div class="bar-seg seg-cadangan" style="width: 6.25%;" title="Operasional & Medis (6.25%)"></div>
+          <div class="schedule-notice">
+            <div class="live-clock-bar">
+              <span><span class="live-dot"></span><strong id="liveTodayDate">Hari ini</strong></span>
+              <span class="tabular" id="liveTodayTime" style="font-weight:600; color:var(--text-primary);">--:--:-- WIB</span>
+            </div>
+            <div class="schedule-notice-title">Countdown Menuju MUBES 2026</div>
+            <div class="schedule-notice-text" id="heroScheduleText">Sabtu, 19 Desember 2026 &bull; 08.00 WIB</div>
+            <div class="countdown-grid-4" id="heroCountdownGrid">
+              <div class="cd-box"><div class="cd-num tabular" id="cdDays">--</div><div class="cd-lbl">Hari</div></div>
+              <div class="cd-box"><div class="cd-num tabular" id="cdHours">--</div><div class="cd-lbl">Jam</div></div>
+              <div class="cd-box"><div class="cd-num tabular" id="cdMins">--</div><div class="cd-lbl">Menit</div></div>
+              <div class="cd-box"><div class="cd-num tabular" id="cdSecs">--</div><div class="cd-lbl">Detik</div></div>
+            </div>
+            <div style="font-size:0.75rem; color:var(--text-secondary); margin-top:0.5rem;" id="heroCountdownText">
+              Menghitung mundur menuju pembukaan sidang di Ruang Kelas Connecting.
+            </div>
           </div>
 
-          <!-- Legend -->
-          <div class="rab-legend-wrap">
-            <div class="legend-box"><span class="legend-color-dot seg-konsumsi"></span> Konsumsi Makan Siang 51 Org (68.75% &bull; Rp 550.000)</div>
-            <div class="legend-box"><span class="legend-color-dot seg-sekretariat"></span> Kesekretariatan & Berkas (13.75% &bull; Rp 110.000)</div>
-            <div class="legend-box"><span class="legend-color-dot seg-logistik"></span> Backdrop Aula (11.25% &bull; Rp 90.000)</div>
-            <div class="legend-box"><span class="legend-color-dot seg-cadangan"></span> Operasional & Medis (6.25% &bull; Rp 50.000)</div>
+          <div class="mini-meta-list">
+            <div class="mini-meta-item">
+              <span>Lokasi</span>
+              <strong id="heroLocText">Ruang Kelas Connecting, Tel-U Purwokerto</strong>
+            </div>
+            <div class="mini-meta-item">
+              <span>Sifat &amp; Peserta</span>
+              <strong>Acara Internal (Seluruh Panitia &amp; Pengurus)</strong>
+            </div>
+            <div class="mini-meta-item">
+              <span>Fokus Forum</span>
+              <strong>LPJ, Komisi AD/ART &amp; Ketetapan</strong>
+            </div>
+            <div class="mini-meta-item">
+              <span>Dokumen Proposal</span>
+              <strong><a href="proposal-mubes-hipmi.html" style="color:var(--gold-dark);">Buka Proposal Formal &rarr;</a></strong>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- EVENT FACTS STRIP -->
+    <section class="facts-strip" aria-label="Fakta Acara MUBES">
+      <div class="container facts-grid">
+        <div class="fact-item">
+          <div class="fact-label">Tanggal &amp; Waktu</div>
+          <div class="fact-value" id="factDateVal">Sabtu, 19 Desember 2026</div>
+          <span class="badge-confirm" id="factDateBadge" style="background:#E7F5EC;color:#166534;">Terkonfirmasi</span>
+        </div>
+        <div class="fact-item">
+          <div class="fact-label">Lokasi Kegiatan</div>
+          <div class="fact-value" id="factLocVal">Ruang Kelas Connecting, Tel-U Purwokerto</div>
+          <span class="badge-confirm" id="factLocBadge" style="background:#E7F5EC;color:#166534;">Terkonfirmasi</span>
+        </div>
+        <div class="fact-item">
+          <div class="fact-label">Peserta Acara</div>
+          <div class="fact-value tabular" id="factPartVal">Seluruh Panitia &amp; Pengurus Internal</div>
+          <span class="badge-confirm" id="factPartBadge" style="background:#E7F5EC;color:#166534;">Acara Internal (Est. 51 Orang)</span>
+        </div>
+        <div class="fact-item">
+          <div class="fact-label">Sesi Persidangan</div>
+          <div class="fact-value tabular">4 Sidang Pleno (I–IV)</div>
+        </div>
+        <div class="fact-item">
+          <div class="fact-label">Unit &amp; Departemen</div>
+          <div class="fact-value tabular">9 Departemen / Unit</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SHOWCASE BANNER KABINET ARTHA JAYANA -->
+    <section class="showcase-band" aria-label="Dokumentasi Kabinet Artha Jayana">
+      <div class="container">
+        <div class="showcase-editorial-card gsap-reveal">
+          <div class="showcase-photo-frame">
+            <img src="assets/img/foto-kegiatan/06-hipmi/foto-pelantikan-artha-jayana-pendopo.jpg" alt="Pelantikan Pengurus Kabinet Artha Jayana HIPMI PT Telkom University Purwokerto di Pendopo Si Panji Kabupaten Banyumas" loading="eager">
+          </div>
+          <div class="showcase-caption-bar">
+            <div style="flex:1 1 320px;">
+              <div class="showcase-caption-title">Soliditas Kabinet Artha Jayana HIPMI PT Telkom University Purwokerto</div>
+              <div class="showcase-caption-sub">Pelantikan pengurus di Pendopo Si Panji Kabupaten Banyumas menuju Musyawarah Besar (MUBES) 2026 sebagai forum akuntabilitas bersama seluruh panitia dan pengurus internal.</div>
+            </div>
+            <div style="display:flex; flex-wrap:wrap; gap:0.45rem; align-items:center;">
+              <span class="pill pill-gold">Kabinet Artha Jayana</span>
+              <span class="pill">9 Departemen Resmi</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FONDASI & TUJUAN -->
+    <section class="section" id="tentang">
+      <div class="container">
+        <div class="section-header gsap-reveal">
+          <h2 class="section-title">Fondasi Musyawarah Besar</h2>
+          <p class="section-subtitle">
+            MUBES 2026 berfokus pada akuntabilitas kinerja Kabinet Artha Jayana, penghargaan atas dedikasi pengurus, dan perumusan ketetapan organisasi tanpa agenda pemilihan umum.
+          </p>
+        </div>
+
+        <div class="grid-3" style="margin-bottom: 3rem;">
+          <article class="card">
+            <div class="card-num">01</div>
+            <h3 class="card-title">Evaluasi LPJ Objektif</h3>
+            <p class="card-text">Menilai dan mengesahkan Laporan Pertanggungjawaban (LPJ) sembilan unit dan departemen secara terukur, terbuka, dan akuntabel.</p>
+          </article>
+          <article class="card">
+            <div class="card-num">02</div>
+            <h3 class="card-title">Apresiasi Pengurus</h3>
+            <p class="card-text">Memberikan penghargaan kelembagaan atas kontribusi seluruh jajaran BPH, Kepala Bidang, Kepala Departemen, dan Staf Kabinet Artha Jayana.</p>
+          </article>
+          <article class="card">
+            <div class="card-num">03</div>
+            <h3 class="card-title">Ketetapan &amp; Rekomendasi</h3>
+            <p class="card-text">Menyempurnakan AD/ART, Pedoman Pokok Organisasi, serta menetapkan rekomendasi program kerja strategis untuk periode berikutnya.</p>
+          </article>
+        </div>
+
+        <div class="section-header gsap-reveal" style="margin-bottom: 1.25rem;">
+          <h3 class="section-title" style="font-size: clamp(1.45rem, 2.4vw, 1.9rem);">Nilai Strategis Bagi Pemangku Kepentingan</h3>
+        </div>
+
+        <div class="tabs-bar" role="tablist">
+          <button class="tab-btn active" role="tab" onclick="switchBenefitTab(event, 'tab-ukm')">Untuk UKM HIPMI PT</button>
+          <button class="tab-btn" role="tab" onclick="switchBenefitTab(event, 'tab-anggota')">Untuk Anggota &amp; Kader</button>
+          <button class="tab-btn" role="tab" onclick="switchBenefitTab(event, 'tab-kampus')">Untuk Telkom University</button>
+        </div>
+
+        <div class="card">
+          <div class="tab-panel active" id="tab-ukm">
+            <h4 class="card-title">Penguatan Tata Kelola &amp; Keberlanjutan UKM HIPMI PT</h4>
+            <p class="card-text">Menjadi wahana evaluasi objektif atas realisasi program kerja Kabinet Artha Jayana, penataan arsip konstitusional AD/ART, serta penyusunan rekomendasi strategis yang terukur bagi kepengurusan berikutnya.</p>
+          </div>
+          <div class="tab-panel" id="tab-anggota">
+            <h4 class="card-title">Pendidikan Organisasi &amp; Aspirasi Kader</h4>
+            <p class="card-text">Memberikan pengalaman langsung tata tertib persidangan formal, ruang penyampaian aspirasi yang sehat, serta transfer pembelajaran manajemen organisasi wirausaha mahasiswa.</p>
+          </div>
+          <div class="tab-panel" id="tab-kampus">
+            <h4 class="card-title">Integritas Ormawa Telkom University Purwokerto</h4>
+            <p class="card-text">Memperkokoh budaya organisasi mahasiswa yang tertib administrasi, akuntabel dalam pelaporan anggaran kemahasiswaan, dan berdampak bagi ekosistem wirausaha kampus.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ALUR PERSIDANGAN & AGENDA -->
+    <section class="section section-alt" id="agenda">
+      <div class="container">
+        <div class="section-header gsap-reveal">
+          <h2 class="section-title">Alur Persidangan &amp; Rundown</h2>
+          <p class="section-subtitle">
+            Rangkaian persidangan disusun mengikuti draf rundown resmi MUBES 2026 dengan fokus pada Pleno Tatib, Pleno LPJ, Sidang Komisi, dan Pengesahan Ketetapan.
+          </p>
+        </div>
+
+        <div class="flow-steps">
+          <div class="flow-step">
+            <div class="flow-step-idx">TAHAP 01</div>
+            <div class="flow-step-name">Registrasi &amp; Pembukaan</div>
+          </div>
+          <div class="flow-step">
+            <div class="flow-step-idx">TAHAP 02</div>
+            <div class="flow-step-name">Sidang Pleno I (Tatib &amp; Presidium)</div>
+          </div>
+          <div class="flow-step">
+            <div class="flow-step-idx">TAHAP 03</div>
+            <div class="flow-step-name">Sidang Pleno II (LPJ Kabinet)</div>
+          </div>
+          <div class="flow-step">
+            <div class="flow-step-idx">TAHAP 04</div>
+            <div class="flow-step-name">Sidang Pleno III (Sidang Komisi)</div>
+          </div>
+          <div class="flow-step">
+            <div class="flow-step-idx">TAHAP 05</div>
+            <div class="flow-step-name">Sidang Pleno IV (Rekomendasi &amp; Ketetapan)</div>
+          </div>
+          <div class="flow-step">
+            <div class="flow-step-idx">TAHAP 06</div>
+            <div class="flow-step-name">Apresiasi &amp; Penutupan</div>
           </div>
         </div>
 
-        <!-- Table Details -->
-        <div class="table-scroll-wrap gsap-reveal">
-          <table class="data-table" id="rabTable">
+        <div class="tabs-bar" style="margin-bottom:1rem;">
+          <button class="tab-btn active" onclick="filterRundown(event, 'all')">Semua Sesi</button>
+          <button class="tab-btn" onclick="filterRundown(event, 'pagi')">Sesi Pagi (08.00–12.00)</button>
+          <button class="tab-btn" onclick="filterRundown(event, 'siang')">Sesi Siang (12.00–15.15)</button>
+          <button class="tab-btn" onclick="filterRundown(event, 'sore')">Sesi Sore (15.15–17.30)</button>
+        </div>
+
+        <div class="table-wrap desktop-table-only">
+          <table>
             <thead>
               <tr>
-                <th style="width: 6%;">No</th>
-                <th>Uraian Kebutuhan</th>
-                <th style="width: 16%;">Volume</th>
-                <th style="width: 18%;">Harga Satuan</th>
-                <th style="width: 18%;">Subtotal</th>
+                <th>No</th>
+                <th>Waktu (Tentatif)</th>
+                <th>Sesi Persidangan</th>
+                <th>Kategori</th>
+                <th>PIC</th>
               </tr>
             </thead>
-            <tbody id="rabTableBody">
-              <!-- Populated by JS -->
-            </tbody>
+            <tbody id="rundownTableBody"></tbody>
           </table>
         </div>
+        <div id="rundownMobileCards" class="mobile-cards-only"></div>
       </div>
     </section>
 
-    <!-- ════ SECTION 7: MITIGASI RISIKO ════ -->
-    <section class="section" id="mitigasi">
+    <!-- LPJ PER DEPARTEMEN -->
+    <section class="section" id="persidangan">
       <div class="container">
-        <div class="section-head gsap-reveal">
-          <span class="section-eyebrow">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-            <span>Kesiapan & Kontingensi</span>
-          </span>
-          <h2 class="section-h2">Matriks Mitigasi Risiko</h2>
-          <p class="section-subtext">
-            Rencana antisipasi preventif dan kuratif untuk memastikan persidangan berjalan tertib tanpa hambatan teknis maupun prosedural.
+        <div class="section-header gsap-reveal">
+          <h2 class="section-title">LPJ per Departemen (9 Unit Resmi)</h2>
+          <p class="section-subtitle">
+            Daftar 9 unit dan departemen resmi Kabinet Artha Jayana. Status progres dokumen di bawah ini menggunakan penanda simulasi hingga LPJ final dikumpulkan melalui Portal Divisi.
           </p>
         </div>
 
-        <div class="mitigasi-matrix" id="mitigasiGrid">
-          <!-- Populated by JS -->
-        </div>
+        <div class="grid-3" id="lpjDeptGrid"></div>
       </div>
     </section>
 
-    <!-- ════ SECTION 8: DOKUMENTASI KEGIATAN HIPMI ════ -->
-    <section class="section" id="galeri" style="background: rgba(18, 14, 8, 0.55);">
+    <!-- DOKUMEN MUBES -->
+    <section class="section section-alt" id="dokumen">
       <div class="container">
-        <div class="section-head gsap-reveal">
-          <span class="section-eyebrow">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
-            <span>Sinergi Nyata Pengurus</span>
-          </span>
-          <h2 class="section-h2">Dokumentasi & Kiprah HIPMI PT</h2>
-          <p class="section-subtext">
-            Potret sinergi dan dinamika kegiatan pengurus UKM HIPMI PT Telkom University Purwokerto selama periode kepengurusan berjalan.
+        <div class="section-header gsap-reveal">
+          <h2 class="section-title">Dokumen Resmi MUBES</h2>
+          <p class="section-subtitle">
+            Tautan hanya aktif untuk dokumen yang sudah tersedia. Dokumen yang masih dalam penyusunan ditandai secara jelas sebagai “Belum tersedia”.
           </p>
         </div>
 
-        <div class="photo-grid-showcase gsap-reveal">
-          <div class="gallery-frame">
-            <img src="assets/img/foto-kegiatan/06-hipmi/foto-departemen-kaderisasi-dan-keanggotaan.webp" alt="Departemen Kaderisasi" loading="lazy" decoding="async" width="400" height="260">
-            <div class="gallery-overlay-lbl">Departemen Kaderisasi & Keanggotaan</div>
-          </div>
-          <div class="gallery-frame">
-            <img src="assets/img/foto-kegiatan/06-hipmi/foto-departement-okk.webp" alt="Departemen OKK HIPMI" loading="lazy" decoding="async" width="400" height="260">
-            <div class="gallery-overlay-lbl">Sinergi Departemen OKK</div>
-          </div>
-          <div class="gallery-frame">
-            <img src="assets/img/foto-kegiatan/06-hipmi/foto-05-dokumentasi.webp" alt="Dokumentasi Pertemuan HIPMI" loading="lazy" decoding="async" width="400" height="260">
-            <div class="gallery-overlay-lbl">Rapat Koordinasi Pengurus</div>
-          </div>
-          <div class="gallery-frame">
-            <img src="assets/img/foto-kegiatan/06-hipmi/foto-profile-yossika-kaderisasi-dan-keanggotaan.webp" alt="Yossika HIPMI" loading="lazy" decoding="async" width="400" height="260">
-            <div class="gallery-overlay-lbl">Yossika Putra &bull; Ketua Panitia MUBES</div>
-          </div>
+        <div class="table-wrap desktop-table-only">
+          <table>
+            <thead>
+              <tr>
+                <th>Dokumen</th>
+                <th>Kategori</th>
+                <th>Pemilik</th>
+                <th>Status</th>
+                <th>Akses</th>
+              </tr>
+            </thead>
+            <tbody id="publicDocsTableBody"></tbody>
+          </table>
         </div>
+        <div id="publicDocsMobileCards" class="mobile-cards-only"></div>
       </div>
     </section>
 
-    <!-- ════ SECTION 9: CTA PROPOSAL ════ -->
-    <section class="section">
+    <!-- STRUKTUR PANITIA -->
+    <section class="section" id="panitia">
       <div class="container">
-        <div class="cta-executive-banner gsap-reveal">
-          <div style="display:flex; justify-content:center; gap:0.75rem; margin-bottom:1.25rem;">
-            <img src="assets/img/logo-hipmi-telu.webp" alt="HIPMI" style="height:44px; width:auto;" width="44" height="44" loading="lazy" decoding="async">
-            <img src="assets/img/logo-artha-jayana.webp" alt="Artha Jayana" style="height:44px; width:auto;" width="44" height="44" loading="lazy" decoding="async">
-          </div>
-          <h2 class="cta-h2">Unduh & Cetak Dokumen Proposal Resmi</h2>
-          <p class="cta-p">
-            Dokumen proposal formal siap cetak A4 atau simpan PDF lengkap dengan kop surat resmi, lembar pengesahan tanda tangan, BAB I–X, serta lampiran surat izin Aula kampus.
+        <div class="section-header gsap-reveal">
+          <h2 class="section-title">Struktur Panitia MUBES 2026</h2>
+          <p class="section-subtitle">
+            Susunan kepanitiaan dikelompokkan berdasarkan struktur pengarah, pelaksana inti, dan koordinator divisi tanpa duplikasi jabatan.
           </p>
-          <div class="cta-btn-group">
-            <a href="proposal-mubes-hipmi.html" target="_blank" class="btn btn-gold" style="font-size:1rem; padding:0.85rem 2.2rem;">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
-              <span>Buka Proposal Resmi (A4 PDF)</span>
-            </a>
-            <a href="index.html" class="btn btn-glass" style="font-size:1rem; padding:0.85rem 1.8rem;">
-              <span>Kembali ke Portofolio Yossika</span>
-            </a>
+        </div>
+
+        <div class="card" style="margin-bottom:1.25rem; border-left:4px solid var(--gold);">
+          <div style="font-weight:700; font-size:0.95rem; margin-bottom:0.35rem;">Anda Panitia? Langsung Buka Arahan Tugas Divisi Anda:</div>
+          <div style="display:flex; flex-wrap:wrap; gap:0.45rem;">
+            <a href="portal.html?panitia=pdd" class="btn btn-outline btn-sm">PDD (Media)</a>
+            <a href="portal.html?panitia=konsumsi" class="btn btn-outline btn-sm">Konsumsi</a>
+            <a href="portal.html?panitia=perkap" class="btn btn-outline btn-sm">Perkap</a>
+            <a href="portal.html?panitia=acara" class="btn btn-outline btn-sm">Acara</a>
+            <a href="portal.html?panitia=humas" class="btn btn-outline btn-sm">Humas</a>
+            <a href="portal.html?panitia=kestari" class="btn btn-outline btn-sm">Kestari</a>
+            <a href="portal.html?panitia=ti" class="btn btn-outline btn-sm">TI &amp; AV</a>
           </div>
+        </div>
+
+        <div id="panitiaAccordionContainer"></div>
+      </div>
+    </section>
+
+    <!-- RAB & TRANSPARANSI + MITIGASI RISIKO -->
+    <section class="section section-alt" id="transparansi">
+      <div class="container">
+        <div class="section-header gsap-reveal">
+          <h2 class="section-title">Rancangan Anggaran Biaya (RAB) &amp; Mitigasi Risiko</h2>
+          <p class="section-subtitle">
+            Ringkasan anggaran berikut berstatus <strong>Rancangan Awal (Perlu Konfirmasi)</strong> untuk estimasi 51 peserta, menunggu pengesahan Bendahara dan Kemahasiswaan.
+          </p>
+        </div>
+
+        <div class="grid-2" style="margin-bottom: 2.5rem;">
+          <div class="card">
+            <div style="font-size:0.85rem; color:var(--text-secondary);">Total Rancangan RAB</div>
+            <div class="tabular" style="font-family:var(--font-serif); font-size:2.2rem; font-weight:700; margin:0.25rem 0;">Rp 800.000</div>
+            <p style="font-size:0.78rem; font-weight:600; color:var(--gold-dark); margin-bottom:0.5rem;">Rancangan Awal &bull; Perlu Konfirmasi</p>
+            <p class="card-text">Alokasi rancangan dari Dana Kemahasiswaan Telkom University Purwokerto. Data realisasi dan bukti transaksi dikelola terpisah pada Portal Divisi (khusus Bendahara &amp; Ketua Pelaksana).</p>
+          </div>
+          <div class="card">
+            <div style="font-weight:700; font-size:0.95rem; margin-bottom:0.75rem;">Distribusi Kategori Rancangan</div>
+            <div id="rabSummaryList" style="display:grid; gap:0.65rem; font-size:0.88rem;"></div>
+          </div>
+        </div>
+
+        <div class="table-wrap desktop-table-only" style="margin-bottom: 3rem;">
+          <table>
+            <thead>
+              <tr>
+                <th>No</th>
+                <th>Kategori &amp; Uraian</th>
+                <th>Volume</th>
+                <th>Harga Satuan</th>
+                <th>Subtotal</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody id="rabTableBody"></tbody>
+          </table>
+        </div>
+        <div id="rabMobileCards" class="mobile-cards-only" style="margin-bottom: 2.5rem;"></div>
+
+        <div id="mitigasi">
+          <h3 class="section-title" style="font-size:1.65rem; margin-bottom:1rem;">Ringkasan Mitigasi Risiko</h3>
+          <div class="grid-3" id="riskGrid"></div>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- Floating Mobile Quick Bar -->
-  <div class="floating-ios-bar">
-    <div class="float-title">MUBES <span>HIPMI PT</span></div>
-    <div style="display:flex; gap:0.4rem;">
-      <a href="#rundown" class="btn btn-glass btn-sm">Jadwal</a>
-      <a href="proposal-mubes-hipmi.html" target="_blank" class="btn btn-gold btn-sm">Proposal PDF ↗</a>
-    </div>
-  </div>
+  <!-- ANDROID & iOS MOBILE APP BOTTOM NAV -->
+  <nav class="mobile-app-bar" aria-label="Navigasi Cepat Mobile">
+    <a href="#beranda" class="mobile-app-item active" data-sec="beranda">
+      <i data-lucide="home" style="width:19px;height:19px;"></i>
+      <span>Beranda</span>
+    </a>
+    <a href="#agenda" class="mobile-app-item" data-sec="agenda">
+      <i data-lucide="calendar-days" style="width:19px;height:19px;"></i>
+      <span>Agenda</span>
+    </a>
+    <a href="#persidangan" class="mobile-app-item" data-sec="persidangan">
+      <i data-lucide="users" style="width:19px;height:19px;"></i>
+      <span>LPJ</span>
+    </a>
+    <a href="#dokumen" class="mobile-app-item" data-sec="dokumen">
+      <i data-lucide="file-text" style="width:19px;height:19px;"></i>
+      <span>Dokumen</span>
+    </a>
+    <a href="portal.html" class="mobile-app-item">
+      <i data-lucide="layout-grid" style="width:19px;height:19px;"></i>
+      <span>Portal</span>
+    </a>
+  </nav>
 
+  <!-- FOOTER -->
   <footer class="site-footer">
     <div class="container">
-      <div class="footer-emblems">
-        <img src="assets/img/logo-hipmi-telu.webp" alt="HIPMI" class="footer-logo" width="36" height="36" loading="lazy" decoding="async">
-        <img src="assets/img/logo-artha-jayana.webp" alt="Artha Jayana" class="footer-logo" width="36" height="36" loading="lazy" decoding="async">
-      </div>
-      <div class="footer-lead">UKM HIPMI PT TELKOM UNIVERSITY PURWOKERTO</div>
-      <p style="margin-bottom:0.4rem; color:var(--gold); font-weight:700;">KABINET ARTHA JAYANA &bull; PERIODE 2026/2027</p>
-      <p style="margin-bottom:1.25rem;">Panitia Pelaksana Musyawarah Besar (MUBES) &bull; Ketua Pelaksana: <strong>Yossika Putra Erlangga</strong></p>
-
-      <!-- ════ MAKER ATTRIBUTION BADGE: PRODUCT BY YOSSIKA ════ -->
-      <div class="product-by-wrap">
-        <span class="product-by-label">Product by</span>
-        <a href="https://yossikaputra.my.id" target="_blank" rel="noopener" class="product-by-pill" aria-label="Portofolio Resmi Yossika Putra">
-          <img src="assets/img/foto-jas-fresh.webp" alt="Yossika Putra Erlangga" class="product-by-avatar" width="26" height="26" loading="lazy">
-          <span class="product-by-name">Yossika Putra</span>
-          <span class="product-by-stat">Portofolio ↗</span>
-          <span class="product-by-badge-icon">✦</span>
-        </a>
-        <div class="product-by-socials">
-          <a href="https://github.com/yoshput" target="_blank" rel="noopener" class="product-by-social-icon" aria-label="GitHub Yoshput" title="GitHub Yoshput">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-          </a>
-          <a href="https://www.linkedin.com/in/yossikaputraerlangga/" target="_blank" rel="noopener" class="product-by-social-icon" aria-label="LinkedIn Yossika" title="LinkedIn Profile">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
-          </a>
-          <a href="https://instagram.com/_yosput" target="_blank" rel="noopener" class="product-by-social-icon" aria-label="Instagram Yossika" title="Instagram @_yosput">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
-          </a>
+      <div class="footer-grid">
+        <div>
+          <div class="footer-title">HIPMI PT Telkom University Purwokerto</div>
+          <p style="color:#A3A3A3; font-size:0.88rem; max-width:44ch; margin-bottom:0.75rem;">
+            Kabinet Artha Jayana. Satu portal untuk menyatukan informasi, koordinasi, akuntabilitas, dan keberlanjutan organisasi.
+          </p>
+          <span style="display:inline-block; font-size:0.8rem; color:#E8D5B0;">
+            Periode Kabinet: 2025/2026 (Validasi admin: 2026/2027)
+          </span>
         </div>
+        <div>
+          <div style="font-weight:600; margin-bottom:0.75rem; font-size:0.9rem;">Navigasi Publik</div>
+          <ul class="footer-links">
+            <li><a href="#beranda">Beranda</a></li>
+            <li><a href="#tentang">Tentang MUBES</a></li>
+            <li><a href="#agenda">Agenda &amp; Rundown</a></li>
+            <li><a href="#persidangan">LPJ 9 Departemen</a></li>
+            <li><a href="proposal-mubes-hipmi.html">Proposal Formal A4</a></li>
+          </ul>
+        </div>
+        <div>
+          <div style="font-weight:600; margin-bottom:0.75rem; font-size:0.9rem;">Portal &amp; Rapat</div>
+          <ul class="footer-links">
+            <li><a href="portal.html">Portal Divisi (Internal)</a></li>
+            <li><a href="sidang.html">Layar Sidang Proyektor</a></li>
+            <li><a href="portal.html#spreadsheet">Spreadsheet Mode</a></li>
+            <li><a href="presentation.html">Mode Presentasi</a></li>
+            <li><a href="#transparansi">Transparansi RAB</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Panitia Pelaksana MUBES HIPMI PT Telkom University Purwokerto. Bersama, melangkah untuk HIPMI yang lebih baik.</span>
+        <span>Dikembangkan untuk koordinasi panitia oleh <a href="https://yossikaputra.my.id" target="_blank" rel="noopener" style="color:#E8D5B0; text-decoration:none;">Yossika Putra</a></span>
       </div>
     </div>
   </footer>
 
-  <!-- Single Source of Truth & Vendor Scripts -->
-  <script src="js/mubes-data.min.js" defer></script>
-  <script src="js/vendor/gsap.min.js" defer></script>
-  <script src="js/vendor/ScrollTrigger.min.js" defer></script>
+  <!-- DEPARTMENT DETAIL MODAL -->
+  <div class="modal-backdrop" id="deptModal" role="dialog" aria-modal="true" aria-labelledby="deptModalTitle">
+    <div class="modal-card">
+      <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:1rem; margin-bottom:1rem;">
+        <div>
+          <h3 id="deptModalTitle" style="font-size:1.5rem; font-weight:800; letter-spacing:-0.02em;">Nama Departemen</h3>
+          <div style="font-size:0.78rem; font-weight:600; color:var(--gold-dark); margin-top:0.2rem;" id="deptModalCode">KODE</div>
+        </div>
+        <button class="btn btn-outline btn-sm" onclick="closeDeptModal()">Tutup</button>
+      </div>
+      <img id="deptModalPoster" src="" alt="Poster Departemen" style="display:none; width:100%; max-height:240px; object-fit:cover; border-radius:12px; border:1px solid var(--border); margin-bottom:1rem;">
+      <p id="deptModalDesc" style="font-size:0.92rem; color:var(--text-secondary); margin-bottom:1rem;"></p>
+      <div style="background:var(--bg-page); border:1px solid var(--border); border-radius:12px; padding:1rem; margin-bottom:1rem;">
+        <div style="font-size:0.75rem; font-weight:700; text-transform:uppercase; color:var(--gold-dark); margin-bottom:0.25rem;">Fokus &amp; Program Kerja Utama</div>
+        <div id="deptModalFocus" style="font-weight:600; font-size:0.9rem; margin-bottom:0.35rem;"></div>
+        <div id="deptModalProker" style="font-size:0.86rem; color:var(--text-secondary);"></div>
+      </div>
+      <div style="margin-bottom:1rem;">
+        <div style="font-size:0.82rem; font-weight:700; margin-bottom:0.4rem;">Pimpinan Unit / Departemen</div>
+        <ul id="deptModalLeaders" style="padding-left:1.15rem; font-size:0.88rem; color:var(--text-secondary);"></ul>
+      </div>
+      <div>
+        <div style="font-size:0.82rem; font-weight:700; margin-bottom:0.4rem;">Anggota / Staf</div>
+        <div id="deptModalStaff" style="font-size:0.86rem; color:var(--text-secondary);"></div>
+      </div>
+      <div style="margin-top:1.25rem; padding-top:1rem; border-top:1px solid var(--border); display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem;">
+        <span class="pill pill-gold" id="deptModalLpjStatus">Status LPJ: Simulasi</span>
+        <a id="deptModalPortalLink" href="portal.html" class="btn btn-primary btn-sm">Buka Workspace Divisi &rarr;</a>
+      </div>
+    </div>
+  </div>
 
-  <!-- Interactive & GSAP Animation Script -->
+  <script src="js/mubes-data.js"></script>
+  <script src="js/supabase-sync.js"></script>
   <script>
-    document.addEventListener("DOMContentLoaded", () => {
-      const data = window.MUBES_DATA;
-      if (!data) return;
-
-      // 1. Render 9 Departemen Resmi Kabinet Artha Jayana (Lengkap dengan Mockup iPhone & Poster Instagram)
-      const lpjCont = document.getElementById("lpjContainer");
-      const deptList = data.departemenKabinet || data.departemenLpj;
-      if (lpjCont && deptList) {
-        lpjCont.innerHTML = deptList.map(dep => {
-          // Poster image URL
-          const posterSrc = dep.posterUrl || `assets/img/feed-hipmi/${dep.id}_poster.webp`;
-
-          // Leadership HTML
-          const leadersHtml = dep.pimpinan && dep.pimpinan.length > 0 ? `
-            <div class="dept-pimpinan-box">
-              <div class="dept-box-label">Pimpinan Departemen</div>
-              <div class="dept-leaders-list">
-                ${dep.pimpinan.map(p => `
-                  <div class="dept-person-pill leader-pill">
-                    <span class="person-name">${p.nama}</span>
-                    <span class="person-role">${p.jabatan || 'Kepala Departemen'}</span>
-                    <span class="person-prodi">${p.prodi}</span>
-                  </div>
-                `).join("")}
-              </div>
-            </div>
-          ` : '';
-
-          // Staff HTML
-          const staffHtml = dep.staf && dep.staf.length > 0 ? `
-            <div class="dept-staf-box">
-              <div class="dept-box-label">Staf Departemen (${dep.staf.length} Orang)</div>
-              <div class="dept-staff-chips">
-                ${dep.staf.map(s => `
-                  <div class="staff-chip">
-                    <strong>${s.nama}</strong>
-                    <span>${s.prodi}</span>
-                  </div>
-                `).join("")}
-              </div>
-            </div>
-          ` : '';
-
-          // Instagram Link Button
-          const igBtnHtml = dep.instagramUrl ? `
-            <a href="${dep.instagramUrl}" target="_blank" rel="noopener noreferrer" class="dept-ig-btn" title="Buka Rilis Resmi Instagram Departemen ${dep.nama}">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
-              <span>Buka di Instagram</span>
-              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" x2="21" y1="14" y2="3"/></svg>
-            </a>
-          ` : '';
-
-          return `
-            <div class="lpj-card dept-card gsap-card">
-              <!-- iPhone Mockup Device Frame -->
-              <div class="iphone-mockup">
-                <div class="iphone-screen">
-                  <!-- iPhone Status Bar -->
-                  <div class="iphone-status-bar">
-                    <span>9:41</span>
-                    <div class="dynamic-island">
-                      <div class="camera-dot"></div>
-                    </div>
-                    <div class="status-icons">
-                      <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3c-4.97 0-9 4.03-9 9 0 2.12.74 4.07 1.97 5.61L4.35 21l3.47-.62C9.28 20.73 10.6 21 12 21c4.97 0 9-4.03 9-9s-4.03-9-9-9z"/></svg>
-                      <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M12 4C7.31 4 3.07 5.9 0 8.98L12 21 24 8.98C20.93 5.9 16.69 4 12 4z"/></svg>
-                      <svg width="14" height="11" viewBox="0 0 24 24" fill="currentColor"><rect x="1" y="6" width="18" height="12" rx="2"/><path d="M23 10v4"/></svg>
-                    </div>
-                  </div>
-
-                  <!-- Instagram In-App Header -->
-                  <div class="ig-header-bar">
-                    <div class="ig-user-profile">
-                      <img src="assets/img/logo-hipmi-pt-telu-official.webp" alt="HIPMI PT" class="ig-user-avatar" width="28" height="28" loading="lazy" decoding="async">
-                      <div class="ig-user-info">
-                        <span class="ig-user-handle">hipmitelkompurwokerto</span>
-                        <span class="ig-user-subtitle">Kabinet Artha Jayana</span>
-                      </div>
-                    </div>
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#94a3b8" stroke-width="2"><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/><circle cx="5" cy="12" r="1"/></svg>
-                  </div>
-
-                  <!-- Instagram Poster Canvas -->
-                  <div class="ig-poster-viewport">
-                    <img src="${posterSrc}" alt="Poster Resmi ${dep.nama}" loading="lazy" decoding="async" width="290" height="362">
-                  </div>
-
-                  <!-- Instagram In-App Actions -->
-                  <div class="ig-actions-row">
-                    <div class="ig-actions-left">
-                      <svg class="ig-action-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
-                      <svg class="ig-action-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
-                      <svg class="ig-action-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
-                    </div>
-                    <svg class="ig-action-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
-                  </div>
-
-                  <!-- Instagram In-App Caption Snip -->
-                  <div class="ig-caption-snip">
-                    <strong>hipmitelkompurwokerto</strong> &bull; <span style="color:var(--gold);">${dep.nama.toUpperCase()}</span></div>
-                </div>
-              </div>
-
-              <!-- Department Details & Meta -->
-              <div class="lpj-top-row">
-                <span class="lpj-code-badge">${dep.kode || 'HIPMI'}</span>
-                ${igBtnHtml}
-              </div>
-              <h3 class="lpj-card-title">${dep.nama}</h3>
-              <p class="lpj-focus-text">${dep.deskripsi || dep.fokus}</p>
-              
-              ${leadersHtml}
-              ${staffHtml}
-
-              <div class="lpj-proker-box">
-                <div class="lpj-proker-lbl">
-                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-                  <span>Fokus Program Kerja & LPJ</span>
-                </div>
-                <div class="lpj-proker-val">${dep.prokerUtama || dep.fokus}</div>
-              </div>
-            </div>
-          `;
-        }).join("");
-      }
-
-      // 2. Render Rundown Timeline
-      renderRundown(data.rundown);
-
-      // 3. Render Divisions (Lengkap dengan Koordinator & Anggota Panitia MUBES)
-      const divCont = document.getElementById("divisionsContainer");
-      if (divCont && data.susunanPanitia && data.susunanPanitia.divisi) {
-        divCont.innerHTML = data.susunanPanitia.divisi.map(div => {
-          const anggotaHtml = div.anggota && div.anggota.length > 0 ? `
-            <div style="margin-top:0.45rem; margin-bottom:0.65rem;">
-              <span style="font-size:0.75rem; font-weight:700; color:var(--text-sub);">Anggota Divisi: </span>
-              <span style="font-size:0.78rem; font-weight:600; color:var(--text-main);">${div.anggota.join(", ")}</span>
-            </div>
-          ` : '';
-
-          return `
-            <div class="division-item-card gsap-card">
-              <h4 class="division-name-head">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
-                <span>${div.namaDivisi}</span>
-              </h4>
-              <div class="division-leader-text">Koordinator: <strong>${div.koordinator}</strong></div>
-              ${anggotaHtml}
-              <ul class="division-tasks-list">
-                ${div.tugas.map(t => `<li class="div-task-row">${t}</li>`).join("")}
-              </ul>
-            </div>
-          `;
-        }).join("");
-      }
-
-      // 4. Render RAB Table
-      const rabBody = document.getElementById("rabTableBody");
-      if (rabBody && data.rab && data.rab.kategori) {
-        let html = "";
-        data.rab.kategori.forEach((kat) => {
-          html += `
-            <tr class="group-row">
-              <td colspan="5">${kat.nama} — Subtotal: Rp ${kat.subtotal.toLocaleString('id-ID')} (${kat.persentase}%)</td>
-            </tr>
-          `;
-          kat.items.forEach(it => {
-            html += `
-              <tr>
-                <td>${it.no}</td>
-                <td><strong>${it.uraian}</strong><br><small style="color:var(--text-dim);">${it.catatan}</small></td>
-                <td>${it.volume}</td>
-                <td class="tabular">Rp ${it.satuan.toLocaleString('id-ID')}</td>
-                <td class="tabular" style="color:var(--gold); font-weight:700;">Rp ${it.jumlah.toLocaleString('id-ID')}</td>
-              </tr>
-            `;
-          });
-        });
-        rabBody.innerHTML = html;
-      }
-
-      // 5. Render Mitigasi Risiko Matrix
-      const mitGrid = document.getElementById("mitigasiGrid");
-      if (mitGrid && data.mitigasiRisiko) {
-        mitGrid.innerHTML = data.mitigasiRisiko.map(r => {
-          let lvlClass = "sev-sedang";
-          if (r.level.toLowerCase().includes("kritis")) lvlClass = "sev-kritis";
-          else if (r.level.toLowerCase().includes("tinggi")) lvlClass = "sev-tinggi";
-
-          return `
-            <div class="risk-panel gsap-card">
-              <div class="risk-top-meta">
-                <span class="risk-code">${r.id} &bull; ${r.kategori}</span>
-                <span class="severity-pill ${lvlClass}">${r.level}</span>
-              </div>
-              <h3 class="risk-heading">${r.risiko}</h3>
-              <div class="risk-impact-box"><strong>Dampak:</strong> ${r.dampak}</div>
-              <div style="font-size:0.75rem; font-weight:800; text-transform:uppercase; letter-spacing:0.08em; color:var(--emerald); margin-bottom:0.4rem; display:flex; align-items:center; gap:0.35rem;">
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-                <span>Rencana Tindakan Mitigasi</span>
-              </div>
-              <ul class="risk-mitigations">
-                ${r.mitigasi.map(m => `<li class="mitigation-point">${m}</li>`).join("")}
-              </ul>
-            </div>
-          `;
-        }).join("");
-      }
-
-      // 6. Start Live Countdown
-      initCountdown(data.waktuTempat.countdownTarget);
-
-      // 7. Initialize GSAP Animations
-      initGsapMotion();
+    // Init cloud read on public page if needed
+    window.addEventListener('mubes:cloud-sync', () => {
+      syncSharedDataToPublic();
+      renderDepartments();
+    });
+  </script>
+  <script>
+    // Mobile drawer
+    const menuToggle = document.getElementById('menuToggle');
+    const mobileDrawer = document.getElementById('mobileDrawer');
+    function closeMobileMenu() {
+      mobileDrawer.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded', 'false');
+    }
+    menuToggle.addEventListener('click', () => {
+      const open = mobileDrawer.classList.toggle('open');
+      menuToggle.setAttribute('aria-expanded', String(open));
     });
 
-    // Theme Switcher
-    function switchTheme(id) {
-      const data = window.MUBES_DATA;
-      if (!data || !data.temaOptions) return;
+    // Tema Utama vs Tema Alternatif toggle
+    let showingAltTheme = false;
+    const toggleAltThemeBtn = document.getElementById('toggleAltThemeBtn');
+    const themeBadgeLabel = document.getElementById('themeBadgeLabel');
+    const heroThemeText = document.getElementById('heroThemeText');
+    toggleAltThemeBtn.addEventListener('click', () => {
+      showingAltTheme = !showingAltTheme;
+      if (showingAltTheme) {
+        themeBadgeLabel.textContent = 'Tema Alternatif (Opsi Pembahasan)';
+        heroThemeText.textContent = '“' + MUBES_DATA.temaKegiatan.temaAlternatif + '”';
+        toggleAltThemeBtn.textContent = 'Kembali ke Tema Utama';
+      } else {
+        themeBadgeLabel.textContent = 'Tema Utama';
+        heroThemeText.textContent = '“' + MUBES_DATA.temaKegiatan.temaUtama + '”';
+        toggleAltThemeBtn.textContent = 'Lihat Tema Alternatif';
+      }
+    });
 
-      const t = data.temaOptions.find(item => item.id === id);
-      if (!t) return;
+    // Benefit tabs
+    function switchBenefitTab(e, panelId) {
+      document.querySelectorAll('#tentang .tab-btn').forEach(b => b.classList.remove('active'));
+      document.querySelectorAll('#tentang .tab-panel').forEach(p => p.classList.remove('active'));
+      e.currentTarget.classList.add('active');
+      document.getElementById(panelId).classList.add('active');
+    }
 
-      document.getElementById("activeThemeTitle").textContent = `"${t.judul}"`;
-      document.getElementById("activeThemeDesc").textContent = t.deskripsi;
+    // Rundown rendering & filtering
+    function renderRundown(filter) {
+      const tbody = document.getElementById('rundownTableBody');
+      const items = MUBES_DATA.rundown.filter(item => {
+        if (filter === 'all') return true;
+        const startHour = parseInt(item.waktu.split('.')[0], 10);
+        if (filter === 'pagi') return startHour < 12;
+        if (filter === 'siang') return startHour >= 12 && startHour < 15;
+        return startHour >= 15;
+      });
+      tbody.innerHTML = items.map(r => `
+        <tr>
+          <td class="tabular">${r.id}</td>
+          <td class="tabular"><strong>${r.waktu}</strong><div style="font-size:0.75rem;">${r.durasi}</div></td>
+          <td><strong>${r.sesi}</strong><div style="font-size:0.82rem; margin-top:0.2rem;">${r.uraian}</div></td>
+          <td><span class="pill">${r.badge}</span></td>
+          <td>${r.pic}</td>
+        </tr>
+      `).join('');
+      const mobRundown = document.getElementById('rundownMobileCards');
+      if (mobRundown) {
+        mobRundown.innerHTML = items.map(r => `
+          <article class="card" style="padding:0.95rem; display:grid; gap:0.45rem;">
+            <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:0.45rem;">
+              <span class="tabular" style="font-size:0.78rem; font-weight:700; color:var(--gold-dark);">${r.waktu} &bull; ${r.durasi}</span>
+              <span class="pill">${r.badge}</span>
+            </div>
+            <div style="font-weight:700; font-size:0.95rem; color:var(--text-primary);">${r.sesi}</div>
+            <div style="font-size:0.82rem; color:var(--text-secondary);">${r.uraian}</div>
+            <div style="font-size:0.78rem; color:var(--text-secondary); padding-top:0.35rem; border-top:1px solid var(--border);">PIC: <strong style="color:var(--text-primary);">${r.pic}</strong></div>
+          </article>
+        `).join('');
+      }
+    }
+    function filterRundown(e, filter) {
+      document.querySelectorAll('#agenda .tab-btn').forEach(b => b.classList.remove('active'));
+      e.currentTarget.classList.add('active');
+      renderRundown(filter);
+    }
 
-      const buttons = document.querySelectorAll("#themeTabGroup .theme-pill-btn");
-      buttons.forEach((btn, idx) => {
-        if (idx === (id - 1)) btn.classList.add("active");
-        else btn.classList.remove("active");
+    // LPJ 9 Departemen
+    function renderDepartments() {
+      const grid = document.getElementById('lpjDeptGrid');
+      const lpjMap = {};
+      (MUBES_DATA.portalSeedData?.lpjStatus || []).forEach(l => { lpjMap[l.division_id] = l; });
+
+      grid.innerHTML = MUBES_DATA.departemenKabinet.map(d => {
+        const lpj = lpjMap[d.id];
+        const statusLabel = lpj ? `Simulasi: ${lpj.statusDokumen} (${lpj.progresPersen}%)` : 'Menunggu data';
+        return `
+          <article class="card dept-card">
+            <div>
+              <h3 class="card-title">${d.nama}</h3>
+              <div style="font-size:0.76rem; font-weight:600; color:var(--gold-dark); margin-bottom:0.45rem;">${d.kode} &bull; ${statusLabel}</div>
+              <p class="card-text" style="font-size:0.84rem;">${d.fokus}</p>
+            </div>
+            <div style="display:flex; justify-content:space-between; align-items:center; padding-top:0.75rem; border-top:1px solid var(--border);">
+              <span style="font-size:0.78rem; color:var(--text-secondary);">${d.pimpinan.length} Pimpinan &bull; ${d.staf.length} Staf</span>
+              <button type="button" class="btn btn-outline btn-sm" onclick="openDeptModal('${d.id}')">Detail &rarr;</button>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function openDeptModal(id) {
+      const d = MUBES_DATA.departemenKabinet.find(x => x.id === id);
+      if (!d) return;
+      const lpj = (MUBES_DATA.portalSeedData?.lpjStatus || []).find(x => x.division_id === id);
+      document.getElementById('deptModalCode').textContent = `Kode Unit: ${d.kode}`;
+      document.getElementById('deptModalTitle').textContent = d.nama;
+      const posterEl = document.getElementById('deptModalPoster');
+      if (posterEl) {
+        if (d.posterUrl) {
+          posterEl.src = d.posterUrl;
+          posterEl.alt = `Poster ${d.nama}`;
+          posterEl.style.display = 'block';
+          posterEl.onerror = () => { posterEl.style.display = 'none'; };
+        } else {
+          posterEl.style.display = 'none';
+        }
+      }
+      document.getElementById('deptModalDesc').textContent = d.deskripsi;
+      document.getElementById('deptModalFocus').textContent = d.fokus;
+      document.getElementById('deptModalProker').textContent = 'Proker Utama: ' + d.prokerUtama;
+      document.getElementById('deptModalLeaders').innerHTML = d.pimpinan.map(p => `<li><strong>${p.nama}</strong> (${p.jabatan}, ${p.prodi})</li>`).join('');
+      document.getElementById('deptModalStaff').innerHTML = d.staf.length
+        ? d.staf.map(s => `<span class="pill" style="margin:0.15rem 0.25rem 0.15rem 0;">${s.nama}</span>`).join('')
+        : '<em>Struktur unit ini terdiri atas pimpinan bidang/bendahara tanpa staf terpisah.</em>';
+      document.getElementById('deptModalLpjStatus').textContent = lpj ? `Status LPJ (Simulasi): ${lpj.statusDokumen} (${lpj.progresPersen}%)` : 'Menunggu data LPJ';
+      document.getElementById('deptModalPortalLink').href = `portal.html?div=${encodeURIComponent(d.id)}#divisi`;
+      document.getElementById('deptModal').classList.add('open');
+    }
+    function closeDeptModal() {
+      document.getElementById('deptModal').classList.remove('open');
+    }
+    document.getElementById('deptModal').addEventListener('click', (e) => {
+      if (e.target.id === 'deptModal') closeDeptModal();
+    });
+
+    // Public Documents
+    function renderPublicDocuments() {
+      const tbody = document.getElementById('publicDocsTableBody');
+      const docs = (MUBES_DATA.portalSeedData?.documents || []).filter(doc => doc.akses.startsWith('Publik'));
+      const extraPublic = [
+        { nama: "Konstitusi & AD/ART HIPMI PT", kategori: "Konstitusi", divisiPemilik: "Steering Committee & PO", statusReview: "Belum tersedia", linkFile: "" },
+        { nama: "Tata Tertib Persidangan MUBES 2026", kategori: "Tata Tertib", divisiPemilik: "PO & Acara", statusReview: "Belum tersedia", linkFile: "" },
+        { nama: "Rundown Persidangan MUBES 2026", kategori: "Rundown", divisiPemilik: "Sie Acara", statusReview: "Tersedia (Tentatif)", linkFile: "#agenda" }
+      ];
+      const all = [...docs, ...extraPublic];
+      tbody.innerHTML = all.map(doc => {
+        const hasValidLink = Boolean(doc.linkFile && doc.linkFile.trim() !== '');
+        const badgeClass = hasValidLink ? 'pill-green' : 'pill-muted';
+        const actionHtml = hasValidLink
+          ? `<a href="${doc.linkFile}" class="btn btn-outline btn-sm">Buka Dokumen</a>`
+          : `<span style="font-size:0.8rem; color:var(--text-secondary);">Belum tersedia</span>`;
+        return `
+          <tr>
+            <td><strong>${doc.nama}</strong></td>
+            <td>${doc.kategori}</td>
+            <td>${doc.divisiPemilik}</td>
+            <td><span class="pill ${badgeClass}">${hasValidLink ? doc.statusReview : 'Belum tersedia'}</span></td>
+            <td>${actionHtml}</td>
+          </tr>
+        `;
+      }).join('');
+      const mobDocs = document.getElementById('publicDocsMobileCards');
+      if (mobDocs) {
+        mobDocs.innerHTML = all.map(doc => {
+          const hasValidLink = Boolean(doc.linkFile && doc.linkFile.trim() !== '');
+          const badgeClass = hasValidLink ? 'pill-green' : 'pill-muted';
+          return `
+            <article class="card" style="padding:0.95rem; display:grid; gap:0.45rem;">
+              <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:0.45rem;">
+                <span style="font-size:0.75rem; font-weight:700; color:var(--gold-dark);">${doc.kategori}</span>
+                <span class="pill ${badgeClass}">${hasValidLink ? doc.statusReview : 'Belum tersedia'}</span>
+              </div>
+              <div style="font-weight:700; font-size:0.93rem;">${doc.nama}</div>
+              <div style="font-size:0.78rem; color:var(--text-secondary);">Pemilik: <strong style="color:var(--text-primary);">${doc.divisiPemilik}</strong></div>
+              ${hasValidLink ? `<a href="${doc.linkFile}" class="btn btn-outline btn-sm" style="justify-self:start; margin-top:0.2rem;">Buka Dokumen</a>` : ''}
+            </article>
+          `;
+        }).join('');
+      }
+    }
+
+    // Panitia Accordion (Consolidated, NO duplicate Ketua Pelaksana)
+    function renderPanitia() {
+      const p = MUBES_DATA.susunanPanitia;
+      const groups = [
+        {
+          title: "Pelindung, Pengarah, Penanggung Jawab & Pembina",
+          open: true,
+          html: `
+            <div class="grid-2" style="gap:0.85rem;">
+              <div><strong>Pelindung:</strong> ${p.pelindung.nama} <div style="font-size:0.8rem;">${p.pelindung.jabatan} &bull; NIP. ${p.pelindung.nip}</div></div>
+              <div><strong>Pengarah:</strong> ${p.pengarah.nama} <div style="font-size:0.8rem;">${p.pengarah.jabatan} &bull; NIP. ${p.pengarah.nip}</div></div>
+              <div><strong>Penanggung Jawab:</strong> ${p.penanggungJawab.nama} <div style="font-size:0.8rem;">${p.penanggungJawab.jabatan} &bull; NIP. ${p.penanggungJawab.nip}</div></div>
+              <div><strong>Pembina UKM:</strong> ${p.pembina.nama} <div style="font-size:0.8rem;">${p.pembina.jabatan} &bull; NIP. ${p.pembina.nip}</div></div>
+            </div>`
+        },
+        {
+          title: "Steering Committee (SC) & Panitia Inti (Ketua Pelaksana, Sekretaris, Bendahara)",
+          open: true,
+          html: `
+            <div style="margin-bottom:0.85rem;">
+              <strong>Steering Committee:</strong>
+              ${p.steeringCommittee.map(s => `${s.nama} (${s.prodi})`).join(' &bull; ')}
+            </div>
+            <div class="grid-3" style="gap:0.85rem;">
+              <div style="background:var(--bg-page); padding:0.85rem; border-radius:10px; border:1px solid var(--border);">
+                <div style="font-size:0.74rem; color:var(--gold-dark); font-weight:700;">KETUA PELAKSANA</div>
+                <strong>${p.ketuaPelaksana.nama}</strong>
+                <div style="font-size:0.78rem;">${p.ketuaPelaksana.prodi} &bull; NIM ${p.ketuaPelaksana.nim}</div>
+              </div>
+              <div style="background:var(--bg-page); padding:0.85rem; border-radius:10px; border:1px solid var(--border);">
+                <div style="font-size:0.74rem; color:var(--gold-dark); font-weight:700;">SEKRETARIS PANITIA</div>
+                <strong>${p.sekretaris[0].nama}</strong>
+                <div style="font-size:0.78rem;">${p.sekretaris[0].prodi} &bull; NIM ${p.sekretaris[0].nim}</div>
+              </div>
+              <div style="background:var(--bg-page); padding:0.85rem; border-radius:10px; border:1px solid var(--border);">
+                <div style="font-size:0.74rem; color:var(--gold-dark); font-weight:700;">BENDAHARA PANITIA</div>
+                <strong>${p.bendahara[0].nama}</strong>
+                <div style="font-size:0.78rem;">${p.bendahara[0].prodi} &bull; NIM ${p.bendahara[0].nim}</div>
+              </div>
+            </div>`
+        },
+        {
+          title: `Divisi Kepanitiaan (${p.divisi.length} Divisi Operasional)`,
+          open: false,
+          html: `<div class="grid-2" style="gap:0.9rem;">` + p.divisi.map(dv => `
+            <div style="background:var(--bg-page); padding:0.95rem; border-radius:10px; border:1px solid var(--border);">
+              <div style="font-weight:700; color:var(--text-primary); margin-bottom:0.25rem;">${dv.namaDivisi}</div>
+              <div style="font-size:0.82rem; margin-bottom:0.35rem;"><strong>Koordinator:</strong> ${dv.koordinator}</div>
+              <div style="font-size:0.8rem; margin-bottom:0.4rem;"><strong>Anggota:</strong> ${dv.anggota.length ? dv.anggota.join(', ') : 'Koordinator / tim lintas bidang'}</div>
+              <ul style="padding-left:1.1rem; font-size:0.8rem;">${dv.tugas.map(t => `<li>${t}</li>`).join('')}</ul>
+            </div>
+          `).join('') + `</div>`
+        }
+      ];
+
+      document.getElementById('panitiaAccordionContainer').innerHTML = groups.map((g, idx) => `
+        <div class="accordion-item ${g.open ? 'open' : ''}">
+          <button type="button" class="accordion-trigger" onclick="this.parentElement.classList.toggle('open')">
+            <span>${g.title}</span>
+            <span style="color:var(--gold-dark); font-size:0.85rem;">Buka / Tutup</span>
+          </button>
+          <div class="accordion-body">${g.html}</div>
+        </div>
+      `).join('');
+    }
+
+    // RAB & Mitigasi
+    function renderTransparency() {
+      const fmt = n => 'Rp ' + Number(n).toLocaleString('id-ID');
+      document.getElementById('rabSummaryList').innerHTML = MUBES_DATA.rab.kategori.map(k => `
+        <div style="display:flex; justify-content:space-between; gap:1rem; padding-bottom:0.45rem; border-bottom:1px solid var(--border);">
+          <span>${k.nama}</span>
+          <strong class="tabular">${fmt(k.subtotal)} (${k.persentase}%)</strong>
+        </div>
+      `).join('');
+
+      const rows = [];
+      const mobRows = [];
+      MUBES_DATA.rab.kategori.forEach(k => {
+        k.items.forEach(it => {
+          rows.push(`
+            <tr>
+              <td class="tabular">${it.no}</td>
+              <td><strong>${it.uraian}</strong><div style="font-size:0.78rem;">${k.nama}</div></td>
+              <td class="tabular">${it.volume}</td>
+              <td class="tabular">${fmt(it.satuan)}</td>
+              <td class="tabular"><strong>${fmt(it.jumlah)}</strong></td>
+              <td><span class="pill pill-gold">Rancangan</span></td>
+            </tr>
+          `);
+          mobRows.push(`
+            <article class="card" style="padding:0.95rem; display:grid; gap:0.45rem;">
+              <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:0.45rem;">
+                <span style="font-size:0.75rem; font-weight:700; color:var(--gold-dark);">${k.nama}</span>
+                <span class="pill pill-gold">Rancangan</span>
+              </div>
+              <div style="font-weight:700; font-size:0.93rem;">${it.uraian}</div>
+              <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.4rem; font-size:0.8rem; color:var(--text-secondary); padding-top:0.35rem; border-top:1px solid var(--border);">
+                <span class="tabular">${it.volume} &times; ${fmt(it.satuan)}</span>
+                <strong class="tabular" style="color:var(--text-primary); font-size:0.9rem;">${fmt(it.jumlah)}</strong>
+              </div>
+            </article>
+          `);
+        });
+      });
+      document.getElementById('rabTableBody').innerHTML = rows.join('');
+      const mobRab = document.getElementById('rabMobileCards');
+      if (mobRab) mobRab.innerHTML = mobRows.join('');
+
+      document.getElementById('riskGrid').innerHTML = MUBES_DATA.mitigasiRisiko.map(r => `
+        <article class="card">
+          <h4 class="card-title">${r.risiko}</h4>
+          <div style="font-size:0.75rem; font-weight:600; color:var(--gold-dark); margin-bottom:0.45rem;">${r.id} &bull; Level: ${r.level}</div>
+          <p class="card-text" style="font-size:0.83rem; margin-bottom:0.6rem;"><strong>Dampak:</strong> ${r.dampak}</p>
+          <ul style="padding-left:1.1rem; font-size:0.82rem; color:var(--text-secondary);">
+            ${r.mitigasi.map(m => `<li>${m}</li>`).join('')}
+          </ul>
+        </article>
+      `).join('');
+    }
+
+    // Sync shared settings & metrics from Portal (Single Source of Truth)
+    function syncSharedDataToPublic() {
+      if (typeof MUBES_SHARED === 'undefined') return;
+      const st = MUBES_SHARED.getSettings();
+      const metrics = MUBES_SHARED.getMetrics();
+      const heroSch = document.getElementById('heroScheduleText');
+      const heroLoc = document.getElementById('heroLocText');
+      const fDate = document.getElementById('factDateVal');
+      const fLoc = document.getElementById('factLocVal');
+      const fPart = document.getElementById('factPartVal');
+      if (heroSch) heroSch.textContent = st.tanggalResmi + (st.waktuResmi ? ' • ' + st.waktuResmi : '');
+      if (heroLoc) heroLoc.textContent = st.lokasiResmi;
+      if (fDate) fDate.textContent = st.tanggalResmi;
+      if (fLoc) fLoc.textContent = st.lokasiResmi;
+      if (fPart) fPart.textContent = st.targetPesertaResmi;
+      if (st.isConfirmed) {
+        ['factDateBadge', 'factLocBadge', 'factPartBadge'].forEach(id => {
+          const el = document.getElementById(id);
+          if (el) { el.textContent = id === 'factPartBadge' ? 'Acara Internal' : 'Terkonfirmasi'; el.style.background = '#E7F5EC'; el.style.color = '#166534'; }
+        });
+      }
+      // Real-time ticking countdown & live clock for verified date (19 Des 2026)
+      startLiveCountdown();
+      if (metrics && metrics.lpjStatus) {
+        MUBES_DATA.portalSeedData.lpjStatus = metrics.lpjStatus;
+      }
+    }
+
+    let countdownTimerId = null;
+    function startLiveCountdown() {
+      const targetIso = MUBES_DATA.waktuTempat.countdownTarget || '2026-12-19T08:00:00+07:00';
+      const targetMs = new Date(targetIso).getTime();
+
+      function tick() {
+        const now = new Date();
+        const todayEl = document.getElementById('liveTodayDate');
+        const timeEl = document.getElementById('liveTodayTime');
+        if (todayEl) {
+          todayEl.textContent = now.toLocaleDateString('id-ID', { weekday: 'long', day: 'numeric', month: 'short', year: 'numeric' });
+        }
+        if (timeEl) {
+          timeEl.textContent = now.toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false }).replace(/\./g, ':') + ' WIB';
+        }
+
+        const diff = targetMs - now.getTime();
+        const dEl = document.getElementById('cdDays');
+        const hEl = document.getElementById('cdHours');
+        const mEl = document.getElementById('cdMins');
+        const sEl = document.getElementById('cdSecs');
+        const txtEl = document.getElementById('heroCountdownText');
+
+        if (diff <= 0) {
+          if (dEl) dEl.textContent = '00';
+          if (hEl) hEl.textContent = '00';
+          if (mEl) mEl.textContent = '00';
+          if (sEl) sEl.textContent = '00';
+          if (txtEl) txtEl.textContent = 'Hari pelaksanaan MUBES telah tiba / berlangsung.';
+          return;
+        }
+        const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+        const hrs = Math.floor((diff / (1000 * 60 * 60)) % 24);
+        const mins = Math.floor((diff / (1000 * 60)) % 60);
+        const secs = Math.floor((diff / 1000) % 60);
+        if (dEl) dEl.textContent = String(days).padStart(2, '0');
+        if (hEl) hEl.textContent = String(hrs).padStart(2, '0');
+        if (mEl) mEl.textContent = String(mins).padStart(2, '0');
+        if (sEl) sEl.textContent = String(secs).padStart(2, '0');
+        if (txtEl) txtEl.textContent = `Tersisa ${days} hari ${hrs} jam menuju pembukaan (Ruang Kelas Connecting).`;
+      }
+
+      tick();
+      if (countdownTimerId) clearInterval(countdownTimerId);
+      countdownTimerId = setInterval(tick, 1000);
+    }
+
+    // GSAP ScrollTrigger & Smooth Motion (Respects prefers-reduced-motion)
+    function initGsapAnimations() {
+      const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (reduced || typeof gsap === 'undefined') return;
+      if (typeof ScrollTrigger !== 'undefined') gsap.registerPlugin(ScrollTrigger);
+
+      gsap.from('.gsap-hero', {
+        y: 18,
+        opacity: 0,
+        duration: 0.65,
+        stagger: 0.1,
+        ease: 'power3.out',
+        clearProps: 'transform,opacity'
+      });
+
+      document.querySelectorAll('.gsap-reveal').forEach(el => {
+        gsap.from(el, {
+          y: 20,
+          opacity: 0,
+          duration: 0.55,
+          ease: 'power2.out',
+          clearProps: 'transform,opacity',
+          scrollTrigger: typeof ScrollTrigger !== 'undefined' ? {
+            trigger: el,
+            start: 'top 88%',
+            once: true
+          } : undefined
+        });
+      });
+
+      document.querySelectorAll('.grid-3 .card, .flow-steps .flow-step').forEach((card, i) => {
+        gsap.from(card, {
+          y: 16,
+          opacity: 0,
+          duration: 0.45,
+          delay: (i % 3) * 0.05,
+          ease: 'power2.out',
+          clearProps: 'transform,opacity',
+          scrollTrigger: typeof ScrollTrigger !== 'undefined' ? {
+            trigger: card,
+            start: 'top 90%',
+            once: true
+          } : undefined
+        });
+      });
+
+      const showcaseImg = document.querySelector('.showcase-photo-frame img');
+      if (showcaseImg && typeof ScrollTrigger !== 'undefined') {
+        gsap.fromTo(showcaseImg, { scale: 1.06 }, {
+          scale: 1,
+          ease: 'none',
+          scrollTrigger: {
+            trigger: '.showcase-editorial-card',
+            start: 'top bottom',
+            end: 'bottom top',
+            scrub: true
+          }
+        });
+      }
+    }
+
+    // Mobile Bottom Bar Active Indicator
+    function initMobileAppBar() {
+      const items = document.querySelectorAll('.mobile-app-item[data-sec]');
+      items.forEach(item => {
+        item.addEventListener('click', () => {
+          items.forEach(i => i.classList.remove('active'));
+          item.classList.add('active');
+        });
       });
     }
 
-    // 3-Pillar Switcher
-    function switchPillar(id) {
-      const panes = document.querySelectorAll(".pillar-pane");
-      panes.forEach(p => p.classList.remove("active"));
-
-      const activePane = document.getElementById(`pane-${id}`);
-      if (activePane) activePane.classList.add("active");
-
-      const btns = document.querySelectorAll(".pillar-btn");
-      btns.forEach(b => b.classList.remove("active"));
-      event.currentTarget.classList.add("active");
-    }
-
-    // Rundown Filter
-    function filterRundown(cat) {
-      const data = window.MUBES_DATA;
-      if (!data) return;
-
-      document.querySelectorAll("#rundownFilters .filter-btn").forEach(b => b.classList.remove("active"));
-      event.currentTarget.classList.add("active");
-
-      let filtered = data.rundown;
-      if (cat === "pagi") {
-        filtered = data.rundown.slice(0, 5);
-      } else if (cat === "siang") {
-        filtered = data.rundown.slice(5, 7);
-      } else if (cat === "sore") {
-        filtered = data.rundown.slice(7, 10);
-      }
-
-      renderRundown(filtered);
-    }
-
-    function renderRundown(items) {
-      const stream = document.getElementById("timelineStream");
-      if (!stream) return;
-
-      stream.innerHTML = items.map(item => `
-        <div class="timeline-node gsap-card">
-          <div class="timeline-dot"></div>
-          <div class="timeline-card">
-            <div class="timeline-header-row">
-              <span class="timeline-time-pill">
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-                <span>${item.waktu}</span>
-              </span>
-              <span class="timeline-dur-text">${item.durasi}</span>
-            </div>
-            <h4 class="timeline-title-text">${item.sesi}</h4>
-            <p class="timeline-desc-text">${item.kegiatan}</p>
-            <div class="timeline-pic-tag">
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
-              <span>PIC: <strong>${item.pic}</strong></span>
-            </div>
-          </div>
-        </div>
-      `).join("");
-    }
-
-    // Countdown Timer logic
-    function initCountdown(targetIso) {
-      const targetDate = new Date(targetIso).getTime();
-
-      function update() {
-        const now = new Date().getTime();
-        const diff = targetDate - now;
-
-        if (diff <= 0) {
-          document.getElementById("cntDays").textContent = "00";
-          document.getElementById("cntHours").textContent = "00";
-          document.getElementById("cntMinutes").textContent = "00";
-          document.getElementById("cntSeconds").textContent = "00";
-          return;
-        }
-
-        const days = Math.floor(diff / (1000 * 60 * 60 * 24));
-        const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
-        const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
-        const seconds = Math.floor((diff % (1000 * 60)) / 1000);
-
-        document.getElementById("cntDays").textContent = String(days).padStart(2, "0");
-        document.getElementById("cntHours").textContent = String(hours).padStart(2, "0");
-        document.getElementById("cntMinutes").textContent = String(minutes).padStart(2, "0");
-        document.getElementById("cntSeconds").textContent = String(seconds).padStart(2, "0");
-      }
-
-      update();
-      setInterval(update, 1000);
-    }
-
-    // GSAP ScrollTrigger Animations
-    function initGsapMotion() {
-      if (!window.gsap) return;
-
-      if (window.ScrollTrigger) {
-        gsap.registerPlugin(ScrollTrigger);
-      }
-
-      // Hero Entrance Timeline
-      const heroTl = gsap.timeline({ defaults: { ease: "power3.out" } });
-      heroTl.fromTo(".gsap-hero-el", 
-        { opacity: 0, y: 24 }, 
-        { opacity: 1, y: 0, duration: 0.85, stagger: 0.12 }
-      );
-
-      // ScrollTrigger for Section Headers
-      if (window.ScrollTrigger) {
-        document.querySelectorAll(".gsap-reveal").forEach(el => {
-          gsap.fromTo(el,
-            { opacity: 0, y: 30 },
-            {
-              opacity: 1,
-              y: 0,
-              duration: 0.75,
-              ease: "power2.out",
-              scrollTrigger: {
-                trigger: el,
-                start: "top 85%",
-                toggleActions: "play none none none"
-              }
-            }
-          );
-        });
-
-        // Stagger for Cards
-        const cardTriggers = [".cycle-grid", ".lpj-grid", ".divisions-grid", ".mitigasi-matrix", ".photo-grid-showcase"];
-        cardTriggers.forEach(sel => {
-          const container = document.querySelector(sel);
-          if (!container) return;
-          gsap.fromTo(container.children,
-            { opacity: 0, y: 28 },
-            {
-              opacity: 1,
-              y: 0,
-              duration: 0.65,
-              stagger: 0.1,
-              ease: "power3.out",
-              scrollTrigger: {
-                trigger: container,
-                start: "top 82%",
-                toggleActions: "play none none none"
-              }
-            }
-          );
-        });
-      }
-    }
+    // Init
+    document.addEventListener('DOMContentLoaded', () => {
+      syncSharedDataToPublic();
+      renderRundown('all');
+      renderDepartments();
+      renderPublicDocuments();
+      renderPanitia();
+      renderTransparency();
+      initMobileAppBar();
+      initGsapAnimations();
+      if (typeof lucide !== 'undefined') lucide.createIcons();
+      if (window.MUBES_CLOUD) MUBES_CLOUD.init({});
+    });
   </script>
 </body>
 </html>
