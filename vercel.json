@@ -1,6 +1,18 @@
 {
   "cleanUrls": true,
   "trailingSlash": false,
+  "redirects": [
+    { "source": "/mubes-hipmi", "destination": "https://mubes-hipmi.vercel.app/", "permanent": true },
+    { "source": "/mubes-hipmi.html", "destination": "https://mubes-hipmi.vercel.app/", "permanent": true },
+    { "source": "/portal", "destination": "https://mubes-hipmi.vercel.app/portal", "permanent": true },
+    { "source": "/portal.html", "destination": "https://mubes-hipmi.vercel.app/portal.html", "permanent": true },
+    { "source": "/sidang", "destination": "https://mubes-hipmi.vercel.app/sidang", "permanent": true },
+    { "source": "/sidang.html", "destination": "https://mubes-hipmi.vercel.app/sidang.html", "permanent": true },
+    { "source": "/presentation", "destination": "https://mubes-hipmi.vercel.app/presentation", "permanent": true },
+    { "source": "/presentation.html", "destination": "https://mubes-hipmi.vercel.app/presentation.html", "permanent": true },
+    { "source": "/proposal-mubes-hipmi", "destination": "https://mubes-hipmi.vercel.app/proposal-mubes-hipmi", "permanent": true },
+    { "source": "/proposal-mubes-hipmi.html", "destination": "https://mubes-hipmi.vercel.app/proposal-mubes-hipmi.html", "permanent": true }
+  ],
   "rewrites": [
     {
       "source": "/jasa",
